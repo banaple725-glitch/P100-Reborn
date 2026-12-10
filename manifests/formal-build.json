@@ -1,0 +1,15 @@
+{
+  "measured_libraries_sha256": {
+    "libggml-cuda.so.1": "b152030df4b779fd488b8d7a62c63e936812c820a51023ffc6b2a76d183861e6",
+    "libllama-common.so.1": "cc59f7273946c90c27c51314e4b715e7cc5e0f300f1eb79c5efd3301db94eb12",
+    "libggml-base.so.1": "16bf84637d0a33c3c72972161777711ee80a37daf9ef617f393dabc3e13bdad5",
+    "libllama.so.1": "ffc07c6c68b000a4a685bd70aea57656824f9b42edc9a6038a76c7e7302c5a88"
+  },
+  "measured_executables_and_other_libraries_sha256": {
+    "llama-server": "a5b3628dd10b6e137e875f0adfbe6be8d21195030da20a08ab2f0621a256ae85",
+    "libllama-server-impl.so": "e9468eb17d0a8f16da9e27cd022baa5b53066a1ac0d14659f10e11f895577806",
+    "libggml.so.1": "31d7bbe3e8769246846bdc0a538e80f8472a441233f434651ff7f6366f609b20",
+    "libggml-cpu.so.1": "a33a67f5227c70eb844e06f3060382956d3c5dc5fba091a0deb3ad326aac1de2",
+    "libmtmd.so.1": "52920bbaa8874a0a2137efefb463518817d6d4f245f3d6f3f3f4189f334dc2f8"
+  }
+}

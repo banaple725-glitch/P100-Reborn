@@ -1,0 +1,18 @@
+# Benchmark
+
+The formal result is the median decode rate of three long runs of `build-qwen4-r9-g`. The host ran ten Tesla P100s with full unquantized Qwen4-35B-A3B FP16 weights and FP16 KV. The runtime used no P2P, no MTP, no speculative decoding and no CUDA Graph execution. The client sent 262,144 actual prompt tokens per run. Each task reused 261,756 tokens and recomputed 388. The context capacity was 266,752 with an output cap of 4,096.
+
+| Workload | Decoded tokens | Decode tok/s | Minimum rolling 128-token tok/s |
+| --- | ---: | ---: | ---: |
+| Handover | 3,042 | 49.7897 | 48.9734 |
+| Capacity | 3,452 | 50.1792 | 49.3459 |
+| Drill | 2,886 | 50.1506 | 49.2872 |
+| Median decode rate | | **50.1506** | |
+
+All runs retrieved the requested answer, produced the completion marker and stopped at natural EOS without truncation. For each request, divide emitted tokens after the first token-bearing SSE event by the time between the first and last token-bearing events. This excludes prefill and time to first token. The rolling minimum uses 127 inter-token intervals. [Formal metrics](../benchmarks/results/formal-r9-g.json)
+
+## Public synthetic workload
+
+Run `python3 benchmarks/scripts/synthetic_256k.py` against a locally launched server. It creates a fictional observatory dossier with a known retrieval code, a common 261,756-token prefix and three synthetic task suffixes. It primes and saves one server slot, restores it for each request and checks total prompt tokens, cache reuse, retrieval, completion markers and EOS. Recurrent checkpoint granularity can change how many tokens are recomputed. The client reports actual cache and prompt evaluation counts.
+
+The synthetic timing uses the formal SSE formula. Its text, generation lengths, state and results are independent of the original private workload. Use its pass/fail output to validate your setup. No synthetic throughput score is part of this release.

@@ -1,0 +1,11 @@
+/source/
+/build/
+/.fetch-*/
+/.venv/
+/slots/
+/models/
+__pycache__/
+*.gguf
+*.part
+.env
+.env.*

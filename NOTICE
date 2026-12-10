@@ -1,0 +1,27 @@
+P100-Reborn v1.0.0
+==================
+
+The inference patch is based on llama.cpp commit
+72a780e6a6b5e64aee96379f67765760003d7948, copyright The ggml authors.
+See LICENSE for the original MIT license. GGUF conversion-related source
+fetched from llama.cpp retains its upstream notices. P100-Reborn's
+redistributable additions are provided under MIT terms.
+
+Upstream engine:
+https://github.com/ggml-org/llama.cpp/tree/72a780e6a6b5e64aee96379f67765760003d7948
+
+Development references and attribution:
+- qr0n, p100-llama-cpp, dc5c644c45f35167edfa041110f8c9bd75404b34
+  https://github.com/qr0n/p100-llama-cpp/tree/dc5c644c45f35167edfa041110f8c9bd75404b34
+- shinbunbun, llama-cpp-pascal-patches, 1a54d61b201afb5dff9f5c3d4c834066f69f6009
+  https://github.com/shinbunbun/llama-cpp-pascal-patches/tree/1a54d61b201afb5dff9f5c3d4c834066f69f6009
+  License retained from the pinned checkout. The public reference was unavailable during packaging.
+- Megla123 and the Scream-P100 contributors, 30b2b8ef9d28c142988cacba395bcbb926a91959
+  https://github.com/Megla123/Scream-P100/tree/30b2b8ef9d28c142988cacba395bcbb926a91959
+- llama.cpp Gated DeltaNet and Top-K work
+  https://github.com/ggml-org/llama.cpp/pull/33868
+  https://github.com/ggml-org/llama.cpp/pull/33952
+
+See third_party/ for the preserved notices and dependency inventory.
+The Qwen4 checkpoint uses Apache-2.0 and is obtained separately.
+This release distributes text sources, scripts, documentation and metrics.

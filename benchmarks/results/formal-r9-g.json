@@ -1,0 +1,40 @@
+{
+  "build": "build-qwen4-r9-g",
+  "runtime_context_tokens": 262144,
+  "median_tokens_per_second": 50.150561312779715,
+  "results": [
+    {
+      "task": 1,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated_tokens": 3042,
+      "tokens_per_second": 49.78965518107216,
+      "rolling_128_min_tokens_per_second": 48.97336473963722,
+      "natural_eos": true,
+      "retrieval_passed": true,
+      "completion_marker_passed": true
+    },
+    {
+      "task": 2,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated_tokens": 3452,
+      "tokens_per_second": 50.17923785729164,
+      "rolling_128_min_tokens_per_second": 49.34591964187232,
+      "natural_eos": true,
+      "retrieval_passed": true,
+      "completion_marker_passed": true
+    },
+    {
+      "task": 3,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated_tokens": 2886,
+      "tokens_per_second": 50.150561312779715,
+      "rolling_128_min_tokens_per_second": 49.287214244659275,
+      "natural_eos": true,
+      "retrieval_passed": true,
+      "completion_marker_passed": true
+    }
+  ]
+}
