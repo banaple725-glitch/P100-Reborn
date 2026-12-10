@@ -12,15 +12,28 @@ P100-Reborn extends llama.cpp to run a modern 35B mixture-of-experts model on te
 
 ## Quick start
 
-Clone using the repository's Code menu, then run the following from the checkout. The build fetches the fixed upstream and applies the release patch. Obtain a compatible FP16 GGUF using the [model guide](docs/REPRODUCIBILITY.md).
+Clone the release and run the environment check, frozen build and model preparation. Install the prerequisites listed by the [environment guide](docs/BUILD.md). The model step checks SHA-256 and can resume interrupted downloads.
 
 ```bash
-bash scripts/build.sh
+git clone --branch v1.0.1 https://github.com/banaple725-glitch/P100-Reborn.git
+cd P100-Reborn
+bash scripts/check-env.sh
+bash scripts/build.sh --frozen
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install ./source/gguf-py
+bash scripts/prepare-model.sh
 export CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7,8,9
 bash scripts/serve.sh --smoke models/Qwen4-35B-A3B-FP16.gguf slots
 ```
 
-In a second terminal, run `python3 benchmarks/scripts/smoke.py`. For the full benchmark, restart without `--smoke` and run `python3 benchmarks/scripts/synthetic_256k.py`. [Step-by-step instructions](docs/QUICKSTART.md)
+Run `python3 benchmarks/scripts/smoke.py` in a second terminal. For full-context measurement, restart without `--smoke` and use the synthetic client.
+
+```bash
+python3 benchmarks/scripts/synthetic_256k.py
+```
+
+[Detailed quickstart](docs/QUICKSTART.md) · [Existing models and disk requirements](docs/REPRODUCIBILITY.md)
 
 ## Requirements
 
@@ -45,7 +58,7 @@ One patch freezes `build-qwen4-r9-g` on llama.cpp commit `72a780e6a6b5e64aee9637
 
 ## Limits and roadmap
 
-The public benchmark uses synthetic text. The original BF16 GGUF is unavailable at its pinned URL. The public checkpoint route is documented and byte identity with the historical weights remains unverified. Formal measurements cover this hardware, model and single-stream workload.
+The historical BF16 file is available from a pinned ggml-org archive. The frozen model contains 558 FP16 and 324 native FP32 tensors. The separate public checkpoint route and synthetic benchmark have yet to be verified end to end. Formal measurements cover this hardware, model and single-stream workload.
 
 **Full FP16 is our baseline, not our performance ceiling.**
 

@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd -- "$(dirname -- "$0")/.."
+if [[ $# -gt 1 || ( $# -eq 1 && $1 != --frozen ) ]]; then
+    printf 'Usage: bash scripts/build.sh [--frozen]\n' >&2
+    exit 2
+fi
 cuda_compiler=${NVCC:-nvcc}
 host_compiler=${CUDAHOSTCXX:-g++-13}
 build_dir=${BUILD_DIR:-build}
@@ -10,8 +14,13 @@ for tool in cmake ninja "$cuda_compiler" "$host_compiler"; do
         exit 1
     fi
 done
-if [[ ! -f source/CMakeLists.txt ]]; then
+if [[ ! -e source ]]; then
     python3 scripts/fetch-source.py
+elif [[ ${1:-} == --frozen ]]; then
+    python3 scripts/fetch-source.py --verify-only
+elif [[ ! -f source/CMakeLists.txt ]]; then
+    printf 'Existing source/ has no CMakeLists.txt. See docs/BUILD.md.\n' >&2
+    exit 1
 fi
 cmake -S source -B "$build_dir" -G Ninja \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=60-real \

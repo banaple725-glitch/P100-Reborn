@@ -1,0 +1,102 @@
+{
+  "relative_event_timings": "decode-events.csv",
+  "tasks": [
+    {
+      "task": "Handover",
+      "token_events": 3042,
+      "generated_tokens": 3042,
+      "decode_seconds": 61.076944,
+      "rolling128_min": 48.973365,
+      "rolling128_max": 50.424041,
+      "rolling128_stddev": 0.294394
+    },
+    {
+      "task": "Capacity",
+      "token_events": 3452,
+      "generated_tokens": 3452,
+      "decode_seconds": 68.773464,
+      "rolling128_min": 49.34592,
+      "rolling128_max": 50.492858,
+      "rolling128_stddev": 0.230714
+    },
+    {
+      "task": "Drill",
+      "token_events": 2886,
+      "generated_tokens": 2886,
+      "decode_seconds": 57.526774,
+      "rolling128_min": 49.287214,
+      "rolling128_max": 50.524829,
+      "rolling128_stddev": 0.266172
+    }
+  ],
+  "hardware": {
+    "sampling_scope": "whole formal job; peaks need not occur together",
+    "sample_count": 49,
+    "gpus_sorted_by_peak_memory_mib": [
+      {
+        "peak_memory_mib": 7268.0,
+        "peak_utilization_percent": 10.0,
+        "anonymous_card": 1
+      },
+      {
+        "peak_memory_mib": 7916.0,
+        "peak_utilization_percent": 56.0,
+        "anonymous_card": 2
+      },
+      {
+        "peak_memory_mib": 7916.0,
+        "peak_utilization_percent": 10.0,
+        "anonymous_card": 3
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 99.0,
+        "anonymous_card": 4
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 41.0,
+        "anonymous_card": 5
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 57.0,
+        "anonymous_card": 6
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 13.0,
+        "anonymous_card": 7
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 100.0,
+        "anonymous_card": 8
+      },
+      {
+        "peak_memory_mib": 8038.0,
+        "peak_utilization_percent": 11.0,
+        "anonymous_card": 9
+      },
+      {
+        "peak_memory_mib": 9714.0,
+        "peak_utilization_percent": 15.0,
+        "anonymous_card": 10
+      }
+    ]
+  },
+  "same_protocol_separate_sessions": [
+    {
+      "stage": "Round 8",
+      "median_decode_tok_s": 48.7001
+    },
+    {
+      "stage": "Round 9",
+      "median_decode_tok_s": 50.1506
+    }
+  ],
+  "limitations": [
+    "The receipt has sampled peaks; it has no per-card mean or decode-only HBM bandwidth.",
+    "Round 8 and Round 9 are separate runs using the same long-test protocol."
+  ]
+}

@@ -1,17 +1,9 @@
-# Tesla P100 Refuses to Die — The First Public Release
+# P100-Reborn v1.0.1 — Reproducibility & Developer Experience
 
-P100-Reborn packages the frozen `build-qwen4-r9-g` inference implementation for Pascal GPUs. Ten Tesla P100s decoded an unquantized Qwen4-35B-A3B model at **50.1506 tok/s median** across three formal runs with FP16 KV and a fully populated 262,144-token context.
+The historical BF16 source is available again from a pinned ggml-org archive. The model preparation tool checks its expected digest, resumes downloads, accepts local BF16 and FP16 GGUFs, and reports tensor precision and frozen-output equivalence. A separate Qwen checkpoint path can produce an alternative FP16 GGUF. [Model guide](docs/REPRODUCIBILITY.md)
 
-| Formal test | Decode tok/s |
-| --- | ---: |
-| Handover | 49.7897 |
-| Capacity | 50.1792 |
-| Drill | 50.1506 |
+The quickstart now includes tagged clone commands, environment checks and a frozen-source build option. The three README versions share the same workflow. The agent guide points to model preparation, automated release checks and the existing optimization IDs. [Quickstart](docs/QUICKSTART.md) · [Agent guide](AGENTS.md)
 
-Each run passed retrieval, completion marker and natural EOS checks. The dual-socket PCIe system used asymmetric 3+1 DIMM population and pinned host-memory transfers, with P2P, MTP and speculative decoding disabled.
+Formal performance is unchanged. `build-qwen4-r9-g` decoded Qwen4-35B-A3B at **50.1506 tok/s median** on ten Tesla P100s after filling 262,144 context tokens. The release adds relative SSE event timings, rolling stability and anonymized GPU memory and utilization peaks. [Benchmark evidence](docs/BENCHMARK.md) · [Hardware](docs/HARDWARE.md)
 
-The release combines GP100 FP16 GEMV and vector loads, fused routed MoE, an eight-shard vocabulary head, asynchronous host staging with event ordering, and runtime-proven QSA index and pool metadata. The single patch applies to a pinned llama.cpp commit. [Implementation and evidence](docs/OPTIMIZATION.md)
-
-Follow the [quickstart](docs/QUICKSTART.md) to build with CUDA 12.6 and launch with your own model. Use the short smoke test to confirm basic generation and the [synthetic 256K workload](docs/BENCHMARK.md) to check full-context correctness and decode timing. The original payload and snapshot remain private. The historical BF16 GGUF is currently unavailable at its pinned URL. The conversion route from the [public checkpoint](docs/REPRODUCIBILITY.md) has yet to be validated against the historical digest.
-
-Round 10's narrow GEMV and MoE cache-policy changes passed scoped checks and lost speed on the compared short runs. The indexer direct-writeback experiment failed with a CUDA illegal memory access. The frozen release carries the validated R9 path. Future investigation is tracked in the [roadmap](docs/ROADMAP.md).
+CPU-only checks validate tracked release files, checksums and links. Source replay also verifies all **4,901** reconstructed files. The original prompt and snapshots remain private. Archive availability was checked by a partial download and matched against historical metadata and tensor tables. This release did not repeat the full archive conversion or long tests. Full official-checkpoint conversion, byte equivalence on that alternative path and a ten-card synthetic benchmark remain unverified.

@@ -11,6 +11,12 @@ The formal result is the median decode rate of three long runs of `build-qwen4-r
 
 All runs retrieved the requested answer, produced the completion marker and stopped at natural EOS without truncation. For each request, divide emitted tokens after the first token-bearing SSE event by the time between the first and last token-bearing events. This excludes prefill and time to first token. The rolling minimum uses 127 inter-token intervals. [Formal metrics](../benchmarks/results/formal-r9-g.json)
 
+![Formal decode rates, stability, stage comparison and sampled GPU memory peaks](../benchmarks/formal-evidence.svg)
+
+[Relative SSE events](../benchmarks/results/decode-events.csv) contain token counts and elapsed seconds since the first token-bearing event of each request. [Derived evidence](../benchmarks/results/formal-evidence.json) includes event counts, total decode time, rolling 128-token minimum, maximum and population standard deviation, and sampled anonymous hardware peaks. Repeated tokens within one SSE event share its timestamp. The figure subsamples the rolling series for readability. No absolute wall-clock timestamps, generated text or prompts are included.
+
+Round 8 and Round 9 medians use the same formal long-test protocol in separate sessions. The historical figure of about 23 tok/s has insufficient comparable evidence for this series. GPU utilization is a sampled whole-job peak. Decode-only bandwidth and mean utilization for each card were not captured.
+
 | Quantity | What the report measures |
 | --- | --- |
 | Context capacity | 266,752 slots for prompt and generation with the full launcher. The smoke launcher configures 4,096. |

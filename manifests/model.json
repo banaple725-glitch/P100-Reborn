@@ -1,0 +1,23 @@
+{
+  "architecture": "qwen4exp",
+  "archive": {
+    "repository": "ggml-org/Qwen4-35B-A3B-GGUF-old",
+    "revision": "139730111990ae9f6dee8c4660d15a3b7a127c95",
+    "filename": "Qwen4-35B-A3B-BF16.gguf",
+    "bytes": 111092612832,
+    "sha256": "6d6bad5e4c8287cef7d90342aa75720cd4eb25ea7c6c3e8a5d906d3cec9ddcbc"
+  },
+  "historical_fp16": {
+    "filename": "Qwen4-35B-A3B-FP16.gguf",
+    "sha256": "007be04ff51020f77f3d7f375f2ecb12d703fc1ce2eca0cbfb9daa4658a32750",
+    "bytes": 111092612832,
+    "tensor_types": {"F16": 558, "F32": 324},
+    "historical_transitions": {"BF16 to F16": 558, "F32 to F32": 324},
+    "fp32_range_fallback_tensors": 0
+  },
+  "checkpoint": {
+    "repository": "Qwen/Qwen4-35B-A3B",
+    "revision": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+    "conversion_free_bytes": 450000000000
+  }
+}

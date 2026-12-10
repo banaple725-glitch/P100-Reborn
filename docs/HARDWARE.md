@@ -1,19 +1,28 @@
 # Hardware
 
-| Item | Formal conditions |
+| Item | Historical reference |
 | --- | --- |
-| GPU | 10 Tesla P100, GP100 / SM 6.0 |
-| Interconnect | PCIe with explicit pinned host-memory staging |
-| Server | Dual socket with asymmetric 3+1 DIMM population |
-| Placement | Process bound to the selected NUMA node |
-| Application clocks during measurement | 715 MHz memory, 1328 MHz graphics |
-| Memory | Observed peak on one GPU was 9,714 MiB |
-| Runtime | One slot, layer split, FP16 K and V, context capacity 266,752 |
+| CPU | 2 × Intel Xeon E5-2686 v4, 2 NUMA nodes |
+| RAM | 128 GiB installed, 4 × 32 GiB DIMMs configured at 2133 MT/s |
+| DIMM population | Three memory channels populated on one socket, one on the other |
+| GPU | 10 × Tesla P100 PCIe 16 GB, GP100 / SM 6.0 |
+| GPU interface | PCIe Gen 3 ×16 maximum capability as reported by the devices |
+| Topology | All ten GPUs reported CPU affinity to the same NUMA node |
+| Transfers | Explicit pinned host-memory staging, no peer access |
+| Application clocks | 715 MHz memory and 1328 MHz graphics during formal measurements |
+| Runtime | One slot, layer split, FP16 K/V, context capacity 266,752 |
+| CPU-resident tensor | `per_layer_token_embd.weight`, 40,960,917,504 bytes in FP16 (about 38.15 GiB). This is tensor storage size, independent of peak CPU RSS. |
+| GPU memory | Sampled per-card peaks span 7,268–9,714 MiB. See [anonymous peaks](../benchmarks/results/formal-evidence.json). |
 
-Choose GPU order using your PCIe topology and available VRAM. The launcher leaves clocks and NUMA binding to the operator. On Linux, `numactl --cpunodebind=NODE` is an optional prefix, with `NODE` selected for your host. CPU power management, GPU clocks, host-memory placement and competing PCIe traffic can affect observed throughput.
+The abstract diagram groups GPUs by CPU affinity. It omits switch paths and exact negotiated link speeds during decode, which were not captured in the formal run.
 
-Set `CUDA_VISIBLE_DEVICES` to a comma-separated list of local GPU indices. The list controls the cards visible to the layer-split loader. The measured preset expects ten cards for the reported result and uses eight output shards. Fewer or differently sized cards may change fast-path eligibility or fail to fit the model. Skip UUIDs or card ordering from other hosts.
+```mermaid
+flowchart LR
+    A["Socket A / NUMA A<br/>3 × 32 GiB"] --- B["Socket B / NUMA B<br/>1 × 32 GiB"]
+    A --- H["Pinned host buffers"]
+    H --- P["PCIe fan-out<br/>10 × P100 PCIe 16 GB"]
+```
 
-Allow VRAM for all model shards, KV and CUDA workspace, with spare capacity on each card. The 9,714 MiB historical peak is an observation for that layout. Use enough system RAM for CPU-resident tensors, pinned transfer buffers and filesystem cache. Host RAM and per-card VRAM minimums across different layouts have not been established. For disk sizing, reserve the model file, room for builds and slot data, and several hundred GB if retaining the checkpoint plus both conversion files. See the [model guide](REPRODUCIBILITY.md).
+Set `CUDA_VISIBLE_DEVICES` to local device indices in your preferred order. The measured preset uses ten visible cards, eight output shards and host staging in both smoke and full-context runs. Fewer cards or a different order can change fast-path eligibility or cause out-of-memory errors. Allow VRAM for weights, KV and CUDA workspace on every selected GPU. Allocate system RAM for the CPU-resident tensor, pinned buffers and the filesystem cache. No general minimum RAM or VRAM was established across other layouts.
 
-The build disables CUDA peer copies and NCCL. Cross-card transfers in this preset use host staging on both the smoke and full-context paths.
+The launcher leaves clocks and process placement to the operator. On Linux, `numactl --cpunodebind=NODE` can place the process on the local GPU-affine node. Balanced memory channels and faster host traffic could improve throughput. Their impact has not been measured. [Benchmark evidence](BENCHMARK.md) · [Model and disk requirements](REPRODUCIBILITY.md)

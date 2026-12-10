@@ -12,15 +12,28 @@ P100-Reborn 扩展了 llama.cpp，在十张 Pascal GPU 上以完整未量化 FP1
 
 ## 快速开始
 
-从仓库的 Code 菜单复制地址并克隆，在根目录执行。构建会获取固定上游并应用补丁。按[模型指南](docs/REPRODUCIBILITY.md)准备兼容的 FP16 GGUF。
+克隆指定版本，检查环境、构建冻结源码并准备模型。按[环境指南](docs/BUILD.md)安装缺失依赖。模型脚本校验 SHA-256，并支持断点续传。
 
 ```bash
-bash scripts/build.sh
+git clone --branch v1.0.1 https://github.com/banaple725-glitch/P100-Reborn.git
+cd P100-Reborn
+bash scripts/check-env.sh
+bash scripts/build.sh --frozen
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install ./source/gguf-py
+bash scripts/prepare-model.sh
 export CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7,8,9
 bash scripts/serve.sh --smoke models/Qwen4-35B-A3B-FP16.gguf slots
 ```
 
-在第二个终端运行 `python3 benchmarks/scripts/smoke.py`。完整基准需去掉 `--smoke` 重启并运行 `python3 benchmarks/scripts/synthetic_256k.py`。[详细步骤](docs/QUICKSTART.md)
+在第二个终端执行 `python3 benchmarks/scripts/smoke.py`。复现满上下文条件时，去掉 `--smoke` 重启，再运行合成基准。
+
+```bash
+python3 benchmarks/scripts/synthetic_256k.py
+```
+
+[详细步骤](docs/QUICKSTART.md) · [已有模型与磁盘要求](docs/REPRODUCIBILITY.md)
 
 ## 环境要求
 
@@ -45,7 +58,7 @@ Linux x86-64、兼容 Pascal 的 NVIDIA 驱动、支持 SM 6.0 的 CUDA Toolkit�
 
 ## 局限与路线图
 
-公开基准使用合成文本。历史 BF16 GGUF 的固定地址已不可获取。文档提供从公开检查点转换的路线，成品尚未验证与历史权重逐字节一致。正式结果适用于本次硬件、模型和单路请求。
+历史 BF16 文件可从 ggml-org 的固定归档获取。冻结权重包含 558 个 FP16 和 324 个原生 FP32 张量。另行提供的公开检查点路线与合成基准尚未端到端验证。正式结果适用于本次硬件、模型和单路请求。
 
 完整 FP16 是当前性能基线，仍有提速空间。均衡内存、量化和激进 MTP 属于后续研究。**100+ tok/s** 是 MTP 的挑战目标，MTP、量化和硬件升级的收益均未测量。[局限](docs/LIMITATIONS.md) · [路线图](docs/ROADMAP.md)
 
