@@ -4,6 +4,15 @@ cd -- "$(dirname -- "$0")/.."
 cuda_compiler=${NVCC:-nvcc}
 host_compiler=${CUDAHOSTCXX:-g++-13}
 build_dir=${BUILD_DIR:-build}
+for tool in cmake ninja "$cuda_compiler" "$host_compiler"; do
+    if ! command -v "$tool" >/dev/null; then
+        printf 'Missing build tool: %s. See docs/BUILD.md.\n' "$tool" >&2
+        exit 1
+    fi
+done
+if [[ ! -f source/CMakeLists.txt ]]; then
+    python3 scripts/fetch-source.py
+fi
 cmake -S source -B "$build_dir" -G Ninja \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=60-real \
     -DCMAKE_CUDA_COMPILER="$(command -v "$cuda_compiler")" \

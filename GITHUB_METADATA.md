@@ -3,10 +3,12 @@
 | Field | Value |
 | --- | --- |
 | Repository name | P100-Reborn |
-| Description | Unquantized Qwen4 MoE inference at 50.15 decode tok/s with a fully populated 256K context on ten Tesla P100s. |
-| Topics | `tesla-p100`, `pascal`, `cuda`, `llama-cpp`, `qwen4`, `moe`, `llm-inference`, `long-context`, `fp16`, `multi-gpu` |
+| Visibility | Public |
+| Default branch | `main` |
+| Description | Deep MoE inference optimization for NVIDIA Tesla P100. 50.15 tok/s on Qwen4-35B-A3B with full FP16 weights and KV cache, real 256K context, no P2P, and no speculative decoding. |
+| Topics | `tesla-p100`, `pascal`, `cuda`, `moe`, `llm-inference`, `inference-optimization`, `fp16`, `multi-gpu`, `long-context`, `affordable-ai`, `legacy-gpu` |
 | Release tag | `v1.0.0` |
-| Release title | P100-Reborn v1.0.0 — Tesla P100 Refuses to Die |
+| Release title | Tesla P100 Refuses to Die — The First Public Release |
 
 **Announcement**
 
