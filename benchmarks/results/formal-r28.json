@@ -1,0 +1,122 @@
+{
+  "application_clocks_mhz": {
+    "graphics": 1189,
+    "memory": 715
+  },
+  "arch": "sm_60",
+  "candidate": {
+    "median_tok_s": 85.63536410112027,
+    "ms_per_token": 11.67741867506018,
+    "results": [
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 83.17405027918856,
+        "stop_type": "eos",
+        "task": "handover",
+        "tok_s": 85.82151174324412,
+        "tokens": 2830,
+        "truncated": false
+      },
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 82.87332330511462,
+        "stop_type": "eos",
+        "task": "capacity",
+        "tok_s": 85.31926593917714,
+        "tokens": 3132,
+        "truncated": false
+      },
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 83.1603350090342,
+        "stop_type": "eos",
+        "task": "drill",
+        "tok_s": 85.63536410112027,
+        "tokens": 3177,
+        "truncated": false
+      }
+    ]
+  },
+  "candidate_name": "rank-packs",
+  "control_name": "build-qwen4-r24-r28-byte-final",
+  "gpu_count": 10,
+  "peak_gpu_memory_mib": 14922.0,
+  "peak_gpu_temp_c": 43.0,
+  "r26_official_median_tok_s": 65.367791,
+  "r27_official_median_tok_s": 72.32434601470891,
+  "same_session_control": {
+    "median_tok_s": 84.63269569883053,
+    "ms_per_token": 11.815764483723258,
+    "results": [
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 81.92808919681943,
+        "stop_type": "eos",
+        "task": "handover",
+        "tok_s": 84.63269569883053,
+        "tokens": 2585,
+        "truncated": false
+      },
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 82.22007443564154,
+        "stop_type": "eos",
+        "task": "capacity",
+        "tok_s": 84.57313776478196,
+        "tokens": 2818,
+        "truncated": false
+      },
+      {
+        "cached_tokens": 261756,
+        "completion_marker": true,
+        "prompt": 262144,
+        "recomputed_tokens": 388,
+        "retrieval_passed": true,
+        "rolling128_min": 81.959553217096,
+        "stop_type": "eos",
+        "task": "drill",
+        "tok_s": 84.79724598823763,
+        "tokens": 3378,
+        "truncated": false
+      }
+    ]
+  },
+  "build": "build-qwen4-r24-r28-rank-packs",
+  "boost_1328_percent_in_task_order": {
+    "same_session_control": [
+      36.67,
+      45.71,
+      42.5
+    ],
+    "candidate": [
+      63.33,
+      60.0,
+      63.75
+    ]
+  },
+  "context_capacity": 266752,
+  "output_limit": 4096,
+  "metric": "Single-stream SSE decode excluding the first token-bearing event",
+  "sample_count_hardware": 71,
+  "hardware_run_seconds": 354.701
+}

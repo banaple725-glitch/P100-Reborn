@@ -1,7 +1,8 @@
-# Limitations
+# What the measurement establishes
 
-- The formal throughput covers one model, one ten-GPU system, one client and a warmed 256K prompt. Cold prefill, time to first token, concurrency and shorter prompts have different performance profiles.
-- The formal workload and slot snapshot are private. The package includes scored aggregates and a separate synthetic protocol.
-- Access to a byte-identical historical BF16 GGUF could not be verified. The official checkpoint route and public synthetic run have yet to be executed on a ten-card system. See [model acquisition](REPRODUCIBILITY.md).
-- Operator comparisons and workload checks cover the recorded model and tasks. Whole-generation bitwise determinism and quality on modified weights or other GPU architectures remain unverified.
-- The published loopback server is intended for local benchmarking. Building from pinned research sources does not establish a production security support commitment.
+- **Scope.** One Qwen4-35B-A3B GGUF, one ten-card PCIe topology, one active stream and three long tasks. No concurrency, prefill, time-to-first-token, power efficiency or other-GPU claim follows from these rates.
+- **Variation.** The measured median was 85.635364 tok/s. The slowest observed 128-token window was 82.873323 tok/s. Boost share and generated lengths differed between arms. A fixed application-clock request did not fix the observed core clock. [Task data](BENCHMARK.md)
+- **Coverage.** Executor V2 handles selected plans, copies and kernels. Main-graph control, cross-device scheduling, final voting and next-token control still involve the host. Generic dispatch for arbitrary expert dimensions, models or concurrent sequences remains unverified. [Execution boundaries](ARCHITECTURE.md)
+- **Numerics.** The FP16 model retains native FP32 tensors and the original accumulation precision per operation. Scoped exact comparisons and task checks do not imply identical generations across processes or a broad quality evaluation.
+- **Resources.** 14,922 MiB was the largest sampled per-card allocation. Sampling can miss brief peaks. Device order, CPU affinity, host memory bandwidth and available pinned memory influence performance. Keep the loaded weights immutable and restart the process after changing models.
+- **Reproduction.** The public client uses synthetic inputs. Original private slots and prompts are unavailable. The historical model digest identifies the measured weights. Alternative checkpoint conversions and fine-tunes have no equivalent benchmark here. This publication reused frozen evidence without another CUDA build, full conversion or ten-GPU run.

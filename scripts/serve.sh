@@ -23,7 +23,7 @@ if [[ ! -x $server ]]; then
     exit 1
 fi
 options=$(python3 -c 'import json; from pathlib import Path
-for key, value in json.loads(Path("configs/example/r9-g.json").read_text()).items():
+for key, value in json.loads(Path("configs/example/rank-packs.json").read_text()).items():
     print(f"{key}={value}")')
 mapfile -t options <<< "$options"
 export NCCL_P2P_DISABLE=1 NCCL_IB_DISABLE=1

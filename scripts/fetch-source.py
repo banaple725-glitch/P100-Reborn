@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch and verify the pinned source, then apply the frozen release patch."""
+"""Fetch and verify the pinned source, then apply the frozen release patches."""
 import argparse
 import hashlib
 import json
@@ -71,13 +71,17 @@ def main():
                 if name:
                     contents.extract(member.replace(name=name), tree, filter="data")
 
+        # Keep git apply from discovering a parent checkout and skipping
+        # patch paths outside the scratch directory's repository prefix.
+        ceiling = str(scratch.resolve()).removeprefix("\\\\?\\")
+        apply_env = dict(os.environ, GIT_CEILING_DIRECTORIES=ceiling)
         for item in manifest["patches"]:
             patch = ROOT / item["path"]
             if digest(patch) != item["sha256"]:
                 raise ValueError(f"Patch SHA-256 mismatch: {item['path']}")
             with patch.open("rb") as stream:
                 subprocess.run(["git", "-c", "core.longpaths=true", "-c", "core.autocrlf=false", "apply", "--no-index",
-                                "--whitespace=nowarn", "-"], cwd=tree, stdin=stream, check=True)
+                                "--whitespace=nowarn", "-"], cwd=tree, env=apply_env, stdin=stream, check=True)
         verify(tree, manifest)
         tree.rename(target)
 

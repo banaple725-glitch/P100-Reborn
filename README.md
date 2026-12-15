@@ -1,21 +1,34 @@
-# Tesla P100 Refuses to Die.
+# P100-Reborn · Pascal Extreme Inference Engine
 
-**Even $80 GPUs Can Run Modern MoE LLMs.**
+[简体中文](README_CN.md) · [Русский](README_RU.md) · [Build and run](docs/QUICKSTART.md) · [Benchmark data](docs/BENCHMARK.md) · [CUDA source map](docs/OPTIMIZATION_MAP.md)
 
-**10× NVIDIA Tesla P100 | Qwen4-35B-A3B | Full FP16 | 256K Context | 50.15 tok/s**
+**85.635364 tok/s** median single-user decode on **10 × NVIDIA Tesla P100 PCIe** with **Qwen4-35B-A3B**. All three long tasks exceeded 85 tok/s with **262,144 actual input tokens** apiece. The median rose **18.40%** from Round 27's 72.324346 tok/s.
 
-**ZERO QUANTIZATION. ZERO P2P. ZERO SPECULATIVE DECODING.**
+P100-Reborn specializes llama.cpp for Pascal SM 6.0. It generates one autoregressive token at a time with full, unquantized FP16 weights, FP16 KV and the original per-operator accumulation precision. Native FP32 tensors stay FP32. Every cross-GPU transfer goes through explicit CPU staging. No P2P, NVLink, PXA, MTP or speculative decoding.
 
-[简体中文](README_CN.md) · [Русский](README_RU.md)
+## Round 28 results
 
-P100-Reborn extends llama.cpp to run a modern 35B mixture-of-experts model on ten Pascal GPUs with a fully populated 262,144-token context, unquantized FP16 weights and FP16 KV cache. These cards cost about **$80 each** when purchased, or **$800 for the GPUs alone**. Historical prices exclude the server and do not reflect current prices.
+| Long task | Output tokens | Decode (tok/s) | Same-session control | Slowest 128-token window |
+| --- | ---: | ---: | ---: | ---: |
+| Handover | 2,830 | 85.821512 | 84.632696 | 83.174050 |
+| Capacity | 3,132 | 85.319266 | 84.573138 | 82.873323 |
+| Drill | 3,177 | 85.635364 | 84.797246 | 83.160335 |
+| **Median** | | **85.635364** | **84.632696** | |
 
-## Quick start
+Each request reused 261,756 cached tokens and evaluated 388 more. All three retrieved the target, emitted the completion marker and stopped at natural EOS without truncation. Timing starts at the first token-bearing stream event and excludes prefill and time to first token. The median corresponds to **11.677419 ms/token**. Peak sampled memory on any one GPU was **14,922 MiB**.
 
-Clone the release and run the environment check, frozen build and model preparation. Install the prerequisites listed by the [environment guide](docs/BUILD.md). The model step checks SHA-256 and can resume interrupted downloads.
+The last change gained 1.002668 tok/s over its session control. The new build spent more samples at 1,328 MHz under identical application clocks. Natural boost and different output lengths contribute to the observed variation. No clock correction was applied. Individual windows dipped below 85 tok/s. [Protocol and clock samples](docs/BENCHMARK.md) · [Limitations](docs/LIMITATIONS.md)
+
+![Measured decode medians for 34 formal milestones from R24 to R28](benchmarks/history.svg)
+
+[34 milestones](benchmarks/results/history.csv) · [72 Round 28 comparisons](benchmarks/results/r28-comparisons.csv) · [Final measurements](benchmarks/results/formal-r28.json)
+
+## Run the frozen engine
+
+The sole release build is `build-qwen4-r24-r28-rank-packs`. The [two source patches](patches/README.md) and pinned llama.cpp archive reconstruct 4,942 files. Weights are obtained separately. On a prepared Linux x86-64 host with Python 3.12+, CUDA 12.6 and ten available P100s, follow the [quickstart](docs/QUICKSTART.md). Allow about 334 GB of free disk space for the default model preparation.
 
 ```bash
-git clone --branch v1.0.1 https://github.com/banaple725-glitch/P100-Reborn.git
+git clone --branch v1.1.0 https://github.com/banaple725-glitch/P100-Reborn.git
 cd P100-Reborn
 bash scripts/check-env.sh
 bash scripts/build.sh --frozen
@@ -23,47 +36,20 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install ./source/gguf-py
 bash scripts/prepare-model.sh
-export CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7,8,9
-bash scripts/serve.sh --smoke models/Qwen4-35B-A3B-FP16.gguf slots
+export CUDA_VISIBLE_DEVICES=1,2,3,4,5,6,7,8,9,0
+numactl --cpunodebind=0 bash scripts/serve.sh models/Qwen4-35B-A3B-FP16.gguf slots
 ```
 
-Run `python3 benchmarks/scripts/smoke.py` in a second terminal. For full-context measurement, restart without `--smoke` and use the synthetic client.
+Adapt the GPU order and CPU node to your topology. Once the loopback server is ready, run `python3 benchmarks/scripts/synthetic_256k.py` from the repository in a second terminal. It exercises the measurement method with public synthetic inputs. The original corpus and snapshots remain private.
 
-```bash
-python3 benchmarks/scripts/synthetic_256k.py
-```
+## How one token moves through the system
 
-[Detailed quickstart](docs/QUICKSTART.md) · [Existing models and disk requirements](docs/REPRODUCIBILITY.md)
+- **Attention** shares each query across four warps. Every real column participates in selection. A 128-bin count narrows the rank boundary, then full FP32 keys resolve close scores and ties.
+- **Experts** use the live top eight routes and the shared expert. Three helper partitions send results through pinned host pages. The owner consumes them in the original order.
+- **Scheduling** overlaps independent projections, splits transfers by consumer and reuses local CUDA graphs. The host still schedules the main graph and combines results from eight vocabulary shards. Executor V2 covers part of the model.
 
-## Requirements
+[Architecture](docs/ARCHITECTURE.md) · [SM60 optimizations](docs/OPTIMIZATION.md) · [Hardware](docs/HARDWARE.md) · [Build](docs/BUILD.md) · [Model and precision](docs/REPRODUCIBILITY.md)
 
-Linux x86-64, a Pascal-compatible NVIDIA driver, and CUDA Toolkit with SM 6.0 support. The reference build used CUDA 12.6, GCC 13, CMake 3.28 and Ninja. Source preparation needs Python 3.12. The formal runs used ten P100s on a dual-socket server with asymmetric 3+1 DIMM population and host-staged PCIe transfers. [Build](docs/BUILD.md) · [GPU selection, memory and disk](docs/HARDWARE.md)
+## Attribution
 
-## Performance
-
-| Formal run | Single-stream decode tok/s |
-| --- | ---: |
-| Handover | 49.7897 |
-| Capacity | 50.1792 |
-| Drill | 50.1506 |
-| Median | **50.1506** |
-
-All three runs passed retrieval, completion-marker and natural EOS checks. Decode timing excludes prefill and time to first token. An early implementation reached roughly **23 tok/s** in historical testing. Strictly comparable conditions could not be established. [Protocol](docs/BENCHMARK.md) · [Formal aggregates](benchmarks/results/formal-r9-g.json)
-
-## What changed in llama.cpp
-
-One patch freezes `build-qwen4-r9-g` on llama.cpp commit `72a780e6a6b5e64aee96379f67765760003d7948`. GP100 vectorized FP16 GEMV accelerates weight reads. Fused MoE kernels preserve ordered expert reduction. An eight-shard vocabulary head and asynchronous host staging improve cross-card scheduling. Compact QSA metadata reduces host-to-device traffic at long context.
-
-[Architecture](docs/ARCHITECTURE.md) · [Optimization map and migration](docs/OPTIMIZATION_MAP.md) · [Agent guide](AGENTS.md) · [Release notes](RELEASE_NOTES.md)
-
-## Limits and roadmap
-
-The historical BF16 file is available from a pinned ggml-org archive. The frozen model contains 558 FP16 and 324 native FP32 tensors. The separate public checkpoint route and synthetic benchmark have yet to be verified end to end. Formal measurements cover this hardware, model and single-stream workload.
-
-**Full FP16 is our baseline, not our performance ceiling.**
-
-Balanced memory channels, quantization and aggressive MTP remain research directions. **100+ tok/s** is a challenge target for MTP. Speed gains from MTP, quantization and hardware upgrades remain unmeasured. [Limitations](docs/LIMITATIONS.md) · [Roadmap](docs/ROADMAP.md)
-
-## License and contributions
-
-MIT for the release patch and upstream engine. The separately obtained Qwen checkpoint uses Apache-2.0. [LICENSE](LICENSE) · [Attribution](NOTICE) · [Contributing](CONTRIBUTING.md)
+[MIT license](LICENSE) · [Upstream contributions](NOTICE) · [Third-party dependencies and design references](third_party/README.md) · [Release notes](RELEASE_NOTES.md)

@@ -1,7 +1,7 @@
-P100-Reborn v1.0.0
+P100-Reborn v1.1.0
 ==================
 
-The inference patch is based on llama.cpp commit
+The inference patch series is based on llama.cpp commit
 72a780e6a6b5e64aee96379f67765760003d7948, copyright The ggml authors.
 See LICENSE for the original MIT license. GGUF conversion-related source
 fetched from llama.cpp retains its upstream notices. P100-Reborn's

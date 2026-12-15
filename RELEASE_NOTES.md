@@ -1,9 +1,26 @@
-# P100-Reborn v1.0.1 — Reproducibility & Developer Experience
+## Pascal Extreme Inference Engine · Round 28
 
-The historical BF16 source is available again from a pinned ggml-org archive. The model preparation tool checks its expected digest, resumes downloads, accepts local BF16 and FP16 GGUFs, and reports tensor precision and frozen-output equivalence. A separate Qwen checkpoint path can produce an alternative FP16 GGUF. [Model guide](docs/REPRODUCIBILITY.md)
+**85.635364 tok/s** median single-stream decode on **10 × NVIDIA Tesla P100 PCIe** running **Qwen4-35B-A3B**, up **18.40%** from R27's 72.324346 tok/s. The sole frozen build is `build-qwen4-r24-r28-rank-packs`.
 
-The quickstart now includes tagged clone commands, environment checks and a frozen-source build option. The three README versions share the same workflow. The agent guide points to model preparation, automated release checks and the existing optimization IDs. [Quickstart](docs/QUICKSTART.md) · [Agent guide](AGENTS.md)
+| Task | Input tokens | Generated | Decode tok/s | Minimum over 128 tokens |
+| --- | ---: | ---: | ---: | ---: |
+| Handover | 262,144 | 2,830 | 85.821512 | 83.174050 |
+| Capacity | 262,144 | 3,132 | 85.319266 | 82.873323 |
+| Drill | 262,144 | 3,177 | 85.635364 | 83.160335 |
 
-Formal performance is unchanged. `build-qwen4-r9-g` decoded Qwen4-35B-A3B at **50.1506 tok/s median** on ten Tesla P100s after filling 262,144 context tokens. The release adds relative SSE event timings, rolling stability and anonymized GPU memory and utilization peaks. [Benchmark evidence](docs/BENCHMARK.md) · [Hardware](docs/HARDWARE.md)
+All three tasks passed retrieval and completion checks and reached natural EOS. Each reused 261,756 cached tokens and evaluated 388 additional tokens. Decode timing excludes prefill and the first token-bearing event. Sampled peak memory reached **14,922 MiB** on one GPU.
 
-CPU-only checks validate tracked release files, checksums and links. Source replay also verifies all **4,901** reconstructed files. The original prompt and snapshots remain private. Archive availability was checked by a partial download and matched against historical metadata and tensor tables. This release did not repeat the full archive conversion or long tests. Full official-checkpoint conversion, byte equivalence on that alternative path and a ten-card synthetic benchmark remain unverified.
+Full unquantized FP16 weights, native FP32 tensors, FP16 KV and original accumulation precision. Single-user, one-token autoregression. Explicit CPU staging. No P2P, NVLink, PXA, MTP or speculative decoding.
+
+The last paired control measured 84.632696 tok/s. The new build sampled higher boost clocks more often and output lengths varied. Results are unadjusted. Executor V2 handles selected paths while the host still coordinates the main graph.
+
+### Contents
+
+- Pinned llama.cpp source with two ordered patches, per-file hashes and the measured SM60 preset
+- CUDA build, model preparation and loopback launcher
+- Synthetic benchmark client, 72 valid paired comparisons and 34 historical milestones
+- English and Chinese guides, architecture, known limits, third-party notices and license files
+
+[English](https://github.com/banaple725-glitch/P100-Reborn/blob/v1.1.0/README.md) · [中文](https://github.com/banaple725-glitch/P100-Reborn/blob/v1.1.0/README_CN.md) · [Build and run](https://github.com/banaple725-glitch/P100-Reborn/blob/v1.1.0/docs/QUICKSTART.md) · [Measurements](https://github.com/banaple725-glitch/P100-Reborn/blob/v1.1.0/docs/BENCHMARK.md)
+
+Download `P100-Reborn-v1.1.0.zip` and its `.sha256` companion. Run `sha256sum -c P100-Reborn-v1.1.0.zip.sha256` from their directory. Extract the ZIP and run `sha256sum -c SHA256SUMS` inside its root. Build preparation retrieves the pinned upstream archive. Weights, private prompts, snapshots and raw logs are excluded. The public workload reproduces the protocol with independent inputs.
