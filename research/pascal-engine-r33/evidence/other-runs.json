@@ -1,0 +1,97 @@
+{
+  "aw_path": [
+    {
+      "task": "handover",
+      "source_revision": "r33-limbs-aw",
+      "prompt_tokens": 262144,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated": 3300,
+      "stop": "eog",
+      "first_ms": 5051.136568,
+      "greedy_window": {
+        "steps": 3299,
+        "duration_ms": 33803.479881,
+        "tok_s": 97.59350255102808
+      },
+      "source_sha256": "1a2928c1aa896a6f1e1c2cbc1d8f11ab854ddd4666634cd80d584eb3ea5c08d7"
+    },
+    {
+      "task": "capacity",
+      "source_revision": "r33-limbs-aw",
+      "prompt_tokens": 262144,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated": 3246,
+      "stop": "eog",
+      "first_ms": 5056.2974,
+      "greedy_window": {
+        "steps": 3245,
+        "duration_ms": 33311.011917,
+        "tok_s": 97.41523337944413
+      },
+      "source_sha256": "fdce437e71edbbcce16cd110cd4fa3c882fac0c0643b3af9164d18bc6f5f4259"
+    },
+    {
+      "task": "drill",
+      "source_revision": "r33-limbs-aw",
+      "prompt_tokens": 262144,
+      "cached_tokens": 261756,
+      "recomputed_tokens": 388,
+      "generated": 3058,
+      "stop": "eog",
+      "first_ms": 23243.931127,
+      "greedy_window": {
+        "steps": 3057,
+        "duration_ms": 31630.979035,
+        "tok_s": 96.64575973501795
+      },
+      "source_sha256": "248962c5bdbb5c0eeeefc4b46ea837d75b16750bc8f40c7be73696fbf03a7551"
+    }
+  ],
+  "nf11": [
+    {
+      "run": 1,
+      "visible": 216,
+      "first_ms": 0.0,
+      "last_visible_ms": 2315.911515,
+      "eos_ms": 2326.871606,
+      "source_sha256": "599f4b429a2eba1aaf0f1ea5e6191cae85a0ed773bd934cac33510dfcc5e46cd"
+    },
+    {
+      "run": 2,
+      "visible": 216,
+      "first_ms": 0.0,
+      "last_visible_ms": 2325.995164,
+      "eos_ms": 2336.83388,
+      "source_sha256": "6b00afb1d7b267495a34396d870f008c448f6555f7a538e5d2b9dd5941268190"
+    }
+  ],
+  "four_card": {
+    "mn102": [
+      34.90422101321669,
+      37.290064515083515,
+      37.008626615357905,
+      37.197159185998075,
+      26.26534433807542,
+      36.778494655561225,
+      37.14601392238713,
+      36.86976551836507,
+      37.04410002359183,
+      36.82314557253574
+    ],
+    "un20": [
+      37.403533120846674,
+      37.01942779749939,
+      37.23510667350583,
+      34.68319991236831,
+      36.967114931631436,
+      33.539273851351815,
+      27.718027496251086,
+      16.165295300656958,
+      36.79349426075018,
+      13.499594948572804
+    ],
+    "source_sha256": "8afc87af4277ecf10e0163be7077ebf894f943dc5cd6d011b5d4d9f1fb56c92d"
+  }
+}
