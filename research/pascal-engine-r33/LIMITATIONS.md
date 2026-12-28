@@ -1,0 +1,8 @@
+# Limitations / 限制
+
+- **Hardware.** The principal evidence is for ten P100 PCIe 16 GB cards and a particular host. Compile targets for SM60 and SM61 are not evidence of performance across Pascal. 主证据来自特定主机的十张 P100。编译目标覆盖 SM60、SM61，不能据此推断所有 Pascal 的运行效果。
+- **Model identity.** R33 results retain the original Qwen4 weights. Later derivatives require their own conversion, prefills, KV, routing, kernel choices and references. Do not reuse results across weights. 原版冻结值不转给后续衍生模型。换权重必须重新生成相关状态与参考。
+- **Timing.** A restored prefix omits most of the cost of first reading the document. A single decode stream gives no aggregate concurrency or latency guarantee. A roughly 32.77 s periodic slowdown remains unexplained. 复用长前缀省去了首次读入的大部分时间。单流成绩无法给出并发和延迟保证。约 32.77 秒周期的减速仍未定因。
+- **Numerics.** Long output IDs in three historical tasks cannot replace full-vocabulary comparison. Some later paths failed independent checks. A GPT-OSS long-list run used incorrect source fields. Cause attribution remains open. 三题输出一致不能代替全词表验算。后续路径存在独立对照失败。GPT-OSS 长清单曾取错字段，归因未定。
+- **Recovery.** Source restoration can be checked offline. The model, original task text, output content, KV, raw service logs, per-host selection tables, binaries and private deployment are absent. Even a successful rebuild needs new validation on the target hardware. 可以离线核对源码，包内不带模型、任务原文、输出、KV、服务日志、机器选核表、二进制和部署。重新编译后仍需实机核验。
+- **Scope.** V2, Phase II and S-series components have different boundaries. G01-R is documented through evidence only. No production scheduling, model compatibility or general mathematical guarantee is implied. G01-R 仅保留证据。各阶段属于不同实现，不能拼成已经完成的通用产品。

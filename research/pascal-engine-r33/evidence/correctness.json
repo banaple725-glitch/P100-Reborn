@@ -1,0 +1,2415 @@
+{
+  "g01r": {
+    "rule": "abs(float64(x)-ref) <= .02 + .01*abs(ref) with radius in ref dtype",
+    "rows": [
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 0
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 181416
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 181416
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 181416
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 181416
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 203647
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 203647
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 203647
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 203647
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 200949
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 200949
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 200949
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 200949
+      },
+      {
+        "mode": "direct",
+        "tag": "original",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 193600
+      },
+      {
+        "mode": "restored",
+        "tag": "original",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 193600
+      },
+      {
+        "mode": "recomputed",
+        "tag": "original",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 193600
+      },
+      {
+        "mode": "reused",
+        "tag": "original",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true,
+        "legacy_outside": 193600
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "eos",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "eos",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "eos",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "eos",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "fresh",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "fresh",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "fresh",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "fresh",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "instant",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "instant",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "instant",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "instant",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 35,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 35,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 35,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 35,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "thinking",
+        "n": 42,
+        "math_outside": 185195,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "thinking",
+        "n": 42,
+        "math_outside": 185195,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "thinking",
+        "n": 42,
+        "math_outside": 185195,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "thinking",
+        "n": 42,
+        "math_outside": 185195,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 36,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 37,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 38,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 39,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 40,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 41,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 42,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "agent",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "agent",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "agent",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "agent",
+        "n": 43,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "twice",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "twice",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "twice",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "twice",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 25,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 26,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 27,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 28,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 29,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 30,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 31,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "unseen",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "unseen",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "unseen",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "unseen",
+        "n": 32,
+        "math_outside": 0,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 2048,
+        "math_outside": 216078,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 2048,
+        "math_outside": 216078,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 2048,
+        "math_outside": 216078,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 2048,
+        "math_outside": 216078,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 2049,
+        "math_outside": 228606,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 2049,
+        "math_outside": 228606,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 2049,
+        "math_outside": 228606,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 2049,
+        "math_outside": 228606,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 2051,
+        "math_outside": 232133,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 2051,
+        "math_outside": 232133,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 2051,
+        "math_outside": 232133,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 2051,
+        "math_outside": 232133,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 2052,
+        "math_outside": 229967,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 2052,
+        "math_outside": 229967,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 2052,
+        "math_outside": 229967,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 2052,
+        "math_outside": 229967,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 2053,
+        "math_outside": 214925,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 2053,
+        "math_outside": 214925,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 2053,
+        "math_outside": 214925,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 2053,
+        "math_outside": 214925,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 4094,
+        "math_outside": 218381,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 4094,
+        "math_outside": 218381,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 4094,
+        "math_outside": 218381,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 4094,
+        "math_outside": 218381,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 4095,
+        "math_outside": 230429,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 4095,
+        "math_outside": 230429,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 4095,
+        "math_outside": 230429,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 4095,
+        "math_outside": 230429,
+        "greedy_match": true
+      },
+      {
+        "mode": "direct",
+        "tag": "sparse",
+        "n": 4096,
+        "math_outside": 208283,
+        "greedy_match": true
+      },
+      {
+        "mode": "restored",
+        "tag": "sparse",
+        "n": 4096,
+        "math_outside": 208283,
+        "greedy_match": true
+      },
+      {
+        "mode": "recomputed",
+        "tag": "sparse",
+        "n": 4096,
+        "math_outside": 208283,
+        "greedy_match": true
+      },
+      {
+        "mode": "reused",
+        "tag": "sparse",
+        "n": 4096,
+        "math_outside": 208283,
+        "greedy_match": true
+      }
+    ],
+    "source_sha256": "43ae199e8fdcde027f4364c00074637340d51f3a9ee69a2d200770ab18439db9",
+    "long": [
+      {
+        "length": 4096,
+        "run": "run10",
+        "reference": "cpu02",
+        "outside": [
+          232418,
+          229505,
+          220424,
+          223991
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run10",
+        "reference": "Haswell1",
+        "outside": [
+          232418,
+          229505,
+          220424,
+          223991
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run10",
+        "reference": "Haswell4",
+        "outside": [
+          232418,
+          229505,
+          220424,
+          223991
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run10",
+        "reference": "Sandybridge1",
+        "outside": [
+          232418,
+          229505,
+          220424,
+          223991
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run12",
+        "reference": "cpu02",
+        "outside": [
+          237739,
+          231599,
+          220059,
+          223671
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run12",
+        "reference": "Haswell1",
+        "outside": [
+          237739,
+          231599,
+          220059,
+          223671
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run12",
+        "reference": "Haswell4",
+        "outside": [
+          237739,
+          231599,
+          220059,
+          223671
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 4096,
+        "run": "run12",
+        "reference": "Sandybridge1",
+        "outside": [
+          237739,
+          231599,
+          220059,
+          223671
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "359f8fc843ff8226d467e50adcea6725d6a3ad749220ba8b2f4fea302d5e0733"
+      },
+      {
+        "length": 32768,
+        "run": "run11",
+        "reference": "cpu03",
+        "outside": [
+          233543,
+          218875,
+          195471,
+          217571
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "73b68dd776424986985573100e452ef6bba5234b29aa06cd31e8bc41d99d2d0f"
+      },
+      {
+        "length": 32768,
+        "run": "run11",
+        "reference": "Haswell4",
+        "outside": [
+          233543
+        ],
+        "greedy": [
+          true
+        ],
+        "source_sha256": "73b68dd776424986985573100e452ef6bba5234b29aa06cd31e8bc41d99d2d0f"
+      },
+      {
+        "length": 32768,
+        "run": "run13",
+        "reference": "cpu03",
+        "outside": [
+          231588,
+          216722,
+          193302,
+          216535
+        ],
+        "greedy": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source_sha256": "73b68dd776424986985573100e452ef6bba5234b29aa06cd31e8bc41d99d2d0f"
+      },
+      {
+        "length": 32768,
+        "run": "run13",
+        "reference": "Haswell4",
+        "outside": [
+          231588
+        ],
+        "greedy": [
+          true
+        ],
+        "source_sha256": "73b68dd776424986985573100e452ef6bba5234b29aa06cd31e8bc41d99d2d0f"
+      }
+    ]
+  },
+  "split": {
+    "input": 262144,
+    "common_blocks": 340,
+    "shared_output": 162,
+    "differing_logits": [
+      {
+        "vote": 1,
+        "different": 248320
+      },
+      {
+        "vote": 163,
+        "different": 248320
+      }
+    ],
+    "source_sha256": "531a6a7e460f775cd15f77b5d127bf44cc949aca515093d683dd1b5426b83b12"
+  },
+  "replay": {
+    "requests": 288,
+    "events": 2980,
+    "rows": 288,
+    "all_equal": true,
+    "source_sha256": "a3cd909a7962ffbe4bbb7a6bbeb234419cef0ed3313562ae9cc12cada6f37720"
+  },
+  "s_close": {
+    "columns": [
+      "legacy8",
+      "fixed8",
+      "fixed72",
+      "s04_72",
+      "argmax72"
+    ],
+    "results": [
+      {
+        "name": "YN_DEFT_A-Full",
+        "equal": 72,
+        "direct": [
+          4,
+          8,
+          63,
+          63,
+          72
+        ],
+        "restored": [
+          4,
+          8,
+          63,
+          63,
+          72
+        ]
+      },
+      {
+        "name": "XAPGR-Full",
+        "equal": 72,
+        "direct": [
+          4,
+          8,
+          63,
+          63,
+          71
+        ],
+        "restored": [
+          4,
+          8,
+          63,
+          63,
+          71
+        ]
+      },
+      {
+        "name": "XR_PDE_APGR-FullK",
+        "equal": 72,
+        "direct": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ],
+        "restored": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ]
+      },
+      {
+        "name": "YS_DEFLT_AR-Full",
+        "equal": 72,
+        "direct": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ],
+        "restored": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ]
+      },
+      {
+        "name": "YS_DEFLT_AGR-Full",
+        "equal": 72,
+        "direct": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ],
+        "restored": [
+          4,
+          8,
+          64,
+          64,
+          72
+        ]
+      },
+      {
+        "name": "XN_DEFT_AGR-Full",
+        "equal": 72,
+        "direct": [
+          3,
+          8,
+          64,
+          64,
+          72
+        ],
+        "restored": [
+          3,
+          8,
+          64,
+          64,
+          72
+        ]
+      }
+    ],
+    "disjoint_by_position": {
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 122643,
+      "30": 162175,
+      "31": 156785,
+      "32": 144442
+    },
+    "source_sha256": "24cc293f4e5276560331f6100d872531d1ebeb6a1448b227dcbf7c7f06b12f9c"
+  }
+}

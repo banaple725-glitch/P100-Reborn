@@ -1,0 +1,5915 @@
+[
+  {
+    "round": 28,
+    "session": "rank-packs",
+    "source_sha256": "f1274832c8dc37e34165230f474667265680fe8ddb5ae58747eecc83e9d02516",
+    "candidate": {
+      "build": "rank-packs",
+      "status": "frozen",
+      "median_tok_s": 85.63536410112027,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2830,
+          "tok_s": 85.82151174324412,
+          "rolling128_min": 83.17405027918856,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3132,
+          "tok_s": 85.31926593917714,
+          "rolling128_min": 82.87332330511462,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3177,
+          "tok_s": 85.63536410112027,
+          "rolling128_min": 83.1603350090342,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    }
+  },
+  {
+    "round": 29,
+    "session": "keys-and-shards",
+    "source_sha256": "5c551110216e5dc28a6c2471e8ddbb5b92edbf1e68e27696e4d9091576ab458a",
+    "candidate": {
+      "build": "keys-and-shards",
+      "status": "frozen",
+      "median_tok_s": 85.64142757912293,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2730,
+          "tok_s": 86.29056896452157,
+          "rolling128_min": 83.83337538643512,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2780,
+          "tok_s": 85.64142757912293,
+          "rolling128_min": 80.58264327945983,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3219,
+          "tok_s": 85.4943370979361,
+          "rolling128_min": 80.5002353116988,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    }
+  },
+  {
+    "round": 29,
+    "session": "p60-base",
+    "source_sha256": "592b9056242413e72c210d935022adfabd96f4996a08b81f0be253e0103b4d91",
+    "candidate": {
+      "build": "p60-base",
+      "status": "dispatched",
+      "median_tok_s": 85.66911866909301,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2742,
+          "tok_s": 85.0349072692635,
+          "rolling128_min": 72.91752279447005,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2708,
+          "tok_s": 85.66911866909301,
+          "rolling128_min": 81.0287240914403,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2928,
+          "tok_s": 86.17521588583682,
+          "rolling128_min": 82.91059587135493,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    }
+  },
+  {
+    "round": 30,
+    "session": "hb-keys-planes",
+    "source_sha256": "8c47714779f876bdc5d2fc6ac019ab64e83b0ab0a0ca564a33b13bae54da1ff2",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 89.8121418462299,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2720,
+          "tok_s": 91.00266420282865,
+          "rolling128_min": 82.70811980482279,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2865,
+          "tok_s": 89.8121418462299,
+          "rolling128_min": 84.7414121603344,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3313,
+          "tok_s": 88.55523143633005,
+          "rolling128_min": 85.29428035723456,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "hb-keys-planes",
+      "status": "not_promoted",
+      "median_tok_s": 85.12798035304951,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2739,
+          "tok_s": 85.27667504502672,
+          "rolling128_min": 82.46428926271304,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3586,
+          "tok_s": 85.12798035304951,
+          "rolling128_min": 83.7196852843441,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2772,
+          "tok_s": 85.12775867507543,
+          "rolling128_min": 83.65004810796574,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 67,
+        "required": 67
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "inbox-aq-four",
+    "source_sha256": "64bac2e51a6be4adcb4dbd1396c847899d32b76c2d569c1a3684ebcef791a83e",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 87.27786662206341,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2781,
+          "tok_s": 87.3921138465688,
+          "rolling128_min": 84.13851183942528,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2957,
+          "tok_s": 87.16109682077679,
+          "rolling128_min": 83.75744901849644,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3723,
+          "tok_s": 87.27786662206341,
+          "rolling128_min": 83.96540028930664,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "inbox-aq-four",
+      "status": "not_promoted",
+      "median_tok_s": 88.28029281569339,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2674,
+          "tok_s": 88.71023186128984,
+          "rolling128_min": 85.68235137114061,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3203,
+          "tok_s": 88.25408071501879,
+          "rolling128_min": 84.25842728628348,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3637,
+          "tok_s": 88.28029281569339,
+          "rolling128_min": 83.02077412337523,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "inbox-count",
+    "source_sha256": "23744f8afa5cc3a391889a46d76038b24213d12635f7761d45167a09e533a174",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.76269821402286,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3252,
+          "tok_s": 88.82819471140702,
+          "rolling128_min": 84.31672958956314,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3412,
+          "tok_s": 88.76269821402286,
+          "rolling128_min": 82.53079618459097,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3492,
+          "tok_s": 88.51774255632782,
+          "rolling128_min": 85.30584098300551,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "inbox-count",
+      "status": "not_promoted",
+      "median_tok_s": 88.54382943735929,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2860,
+          "tok_s": 88.91236647566616,
+          "rolling128_min": 83.58679822993956,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3841,
+          "tok_s": 88.54382943735929,
+          "rolling128_min": 83.12453981580369,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3254,
+          "tok_s": 88.35700315182623,
+          "rolling128_min": 82.46549299905895,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "inbox-window",
+    "source_sha256": "0f3a5e5737f4e691a048cc14eb6720bf2a2b83f5117f0d0dceec497fda0cf7e4",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 87.84911600184127,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3110,
+          "tok_s": 87.66948089489283,
+          "rolling128_min": 85.66337720342716,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3431,
+          "tok_s": 87.84911600184127,
+          "rolling128_min": 85.3914326492486,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2860,
+          "tok_s": 87.89406228240942,
+          "rolling128_min": 86.28023885266312,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "inbox-window",
+      "status": "not_promoted",
+      "median_tok_s": 88.32808369196007,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2671,
+          "tok_s": 88.32808369196007,
+          "rolling128_min": 86.12672217551454,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3271,
+          "tok_s": 88.75425140972166,
+          "rolling128_min": 86.88185093208064,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3491,
+          "tok_s": 88.0952633059706,
+          "rolling128_min": 84.92427942039798,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 118,
+        "required": 118
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "native-quad",
+    "source_sha256": "a515e762e74a1431e1c023254fafec74630ea3bf7c6f05544da0fab43cb551da",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.02198734851694,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2838,
+          "tok_s": 87.79416796867217,
+          "rolling128_min": 84.52049129640892,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3033,
+          "tok_s": 88.02198734851694,
+          "rolling128_min": 83.19345516892982,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3998,
+          "tok_s": 88.43463257502889,
+          "rolling128_min": 86.0380853541285,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "native-quad",
+      "status": "not_promoted",
+      "median_tok_s": 85.65198487050067,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3207,
+          "tok_s": 85.63549235204026,
+          "rolling128_min": 83.98529464270943,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2453,
+          "tok_s": 85.65198487050067,
+          "rolling128_min": 84.48309559925326,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2972,
+          "tok_s": 85.85482519673721,
+          "rolling128_min": 84.53238139347056,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 94,
+        "required": 94
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "octet-inbox",
+    "source_sha256": "6a4201e9bcc8222d75572f084519557b298792a7d89d8bb6aba04313f421544d",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.23147928763129,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2804,
+          "tok_s": 88.23147928763129,
+          "rolling128_min": 82.42093397158892,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3122,
+          "tok_s": 88.07489711897153,
+          "rolling128_min": 84.70662041138904,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3408,
+          "tok_s": 88.23753543304491,
+          "rolling128_min": 82.39137042288267,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "octet-inbox",
+      "status": "frozen",
+      "median_tok_s": 88.72798734931605,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2831,
+          "tok_s": 88.80603991200948,
+          "rolling128_min": 83.8916643356452,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3320,
+          "tok_s": 88.72798734931605,
+          "rolling128_min": 83.2636166626584,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3295,
+          "tok_s": 88.57969729554176,
+          "rolling128_min": 85.57622981937945,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "octet-terminal",
+    "source_sha256": "e09699de590ef0e0e2abb5a18d0dde763b9bb33fca84b0263028dae6e2ee533c",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 84.72366179505202,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3026,
+          "tok_s": 84.8121842811768,
+          "rolling128_min": 77.6230507115971,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3779,
+          "tok_s": 84.72366179505202,
+          "rolling128_min": 78.78771641411882,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2430,
+          "tok_s": 84.54420933942193,
+          "rolling128_min": 79.08504870622181,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "octet-terminal",
+      "status": "frozen",
+      "median_tok_s": 88.59049556873336,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2851,
+          "tok_s": 88.39672862406262,
+          "rolling128_min": 83.49225404585839,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2705,
+          "tok_s": 88.59049556873336,
+          "rolling128_min": 81.9472000962296,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3104,
+          "tok_s": 89.21905797954685,
+          "rolling128_min": 83.73496651001372,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "p60-inbox",
+    "source_sha256": "334c4c2195b76ab711e2c6e8b6bc8c2815885eb9ba0da2782eb45bf8050a763a",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.11468550256406,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2668,
+          "tok_s": 90.52425124192958,
+          "rolling128_min": 84.2617886646996,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2989,
+          "tok_s": 88.11468550256406,
+          "rolling128_min": 85.17056816674757,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2728,
+          "tok_s": 88.05617050671692,
+          "rolling128_min": 85.2155482597624,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "p60-inbox",
+      "status": "not_promoted",
+      "median_tok_s": 88.70041748104485,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3087,
+          "tok_s": 88.78221556668169,
+          "rolling128_min": 85.06689284092559,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3411,
+          "tok_s": 88.70041748104485,
+          "rolling128_min": 85.27097020180071,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3029,
+          "tok_s": 88.56374878968181,
+          "rolling128_min": 84.78802025880582,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "p60-octet",
+    "source_sha256": "9fed0ee14613361062d680653d33fb587d18bb9d5cb67126725c7ac25ca4e606",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.42621659932108,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2899,
+          "tok_s": 88.36221665442115,
+          "rolling128_min": 81.65962160106302,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3189,
+          "tok_s": 88.42621659932108,
+          "rolling128_min": 82.02536197428459,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3151,
+          "tok_s": 88.42914172025883,
+          "rolling128_min": 83.78359206632356,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "p60-octet",
+      "status": "frozen",
+      "median_tok_s": 88.68960452624623,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2652,
+          "tok_s": 88.720555398783,
+          "rolling128_min": 83.41892645560053,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3280,
+          "tok_s": 88.62844481901932,
+          "rolling128_min": 84.92911580800664,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2697,
+          "tok_s": 88.68960452624623,
+          "rolling128_min": 82.4607610518953,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 116,
+        "required": 116
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "p60-resident-hc",
+    "source_sha256": "3f4d66fbe877a5ea5a96d5f245270f4605593bf1e6907e414dde19f4adea7354",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.25171236067612,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3090,
+          "tok_s": 90.25171236067612,
+          "rolling128_min": 87.08353813827651,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2962,
+          "tok_s": 90.3686898204387,
+          "rolling128_min": 86.728308835802,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3821,
+          "tok_s": 90.2165730235062,
+          "rolling128_min": 80.30929297058354,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "p60-resident-hc",
+      "status": "not_promoted",
+      "median_tok_s": 90.39627827868347,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2679,
+          "tok_s": 91.01018330433052,
+          "rolling128_min": 88.5663108239671,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3452,
+          "tok_s": 90.36304578121491,
+          "rolling128_min": 88.35436037209608,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3027,
+          "tok_s": 90.39627827868347,
+          "rolling128_min": 88.876425535892,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 125,
+        "required": 125
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "p60-window-four",
+    "source_sha256": "70e247cf188d60d148721e00a70eaadb03ed890d864b43b76dda131bcea0bf1c",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.91902131150718,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2781,
+          "tok_s": 90.62118311944408,
+          "rolling128_min": 84.23607778111874,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3567,
+          "tok_s": 91.18067534910585,
+          "rolling128_min": 85.89160446234798,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3505,
+          "tok_s": 90.91902131150718,
+          "rolling128_min": 85.0897378344413,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "p60-window-four",
+      "status": "not_promoted",
+      "median_tok_s": 90.63428255621528,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2800,
+          "tok_s": 91.03533295742521,
+          "rolling128_min": 87.03304681702339,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3613,
+          "tok_s": 90.63428255621528,
+          "rolling128_min": 81.20739560812197,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3420,
+          "tok_s": 90.50390042986184,
+          "rolling128_min": 83.36928425116591,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 118,
+        "required": 118
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "rank-page-six",
+    "source_sha256": "6dc8325be942cdb466ed9cfd9c26539f5be2fa87bc020d9861784c0fec2accbd",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.7190720114984,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2728,
+          "tok_s": 87.27876723800065,
+          "rolling128_min": 83.08663107716126,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2745,
+          "tok_s": 88.7190720114984,
+          "rolling128_min": 82.40469797817566,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3167,
+          "tok_s": 88.9012860525864,
+          "rolling128_min": 83.97012723501517,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "rank-page-six",
+      "status": "not_promoted",
+      "median_tok_s": 86.03750443438709,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2672,
+          "tok_s": 86.03750443438709,
+          "rolling128_min": 78.51895674180182,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2636,
+          "tok_s": 86.27761599548435,
+          "rolling128_min": 78.99149122430411,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2988,
+          "tok_s": 85.84479670927654,
+          "rolling128_min": 79.04304947573321,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 109,
+        "required": 109
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "resident-idle",
+    "source_sha256": "7cccacc427cbbcea0f0e6397c215fa5ba5f010d12dd376934ad78f9556638cad",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.25352694021892,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2644,
+          "tok_s": 93.71293364581753,
+          "rolling128_min": 92.27038803729772,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2823,
+          "tok_s": 92.25352694021892,
+          "rolling128_min": 85.78757762177996,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2878,
+          "tok_s": 90.16011027860233,
+          "rolling128_min": 84.10243877497743,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "resident-idle",
+      "status": "not_promoted",
+      "median_tok_s": 91.18541997011727,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2694,
+          "tok_s": 90.11131709786935,
+          "rolling128_min": 77.38282780574157,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3257,
+          "tok_s": 91.59082398979334,
+          "rolling128_min": 83.90566178576815,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3355,
+          "tok_s": 91.18541997011727,
+          "rolling128_min": 79.67774160163422,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 126,
+        "required": 126
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "resident-reverse",
+    "source_sha256": "43be12e1e211a2c22229df3feaa6e7db7a7b3e103fb7d961b7808fdf2853d1c7",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 89.99501366270543,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2941,
+          "tok_s": 90.5618973956727,
+          "rolling128_min": 82.06877262016282,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3289,
+          "tok_s": 89.99501366270543,
+          "rolling128_min": 82.97126643425376,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3461,
+          "tok_s": 89.92642791788985,
+          "rolling128_min": 84.411995904291,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "resident-reverse",
+      "status": "not_promoted",
+      "median_tok_s": 91.71585585074435,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2952,
+          "tok_s": 91.70250159731864,
+          "rolling128_min": 84.32211010598112,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3289,
+          "tok_s": 91.71585585074435,
+          "rolling128_min": 85.43007483267004,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3014,
+          "tok_s": 92.3003582512439,
+          "rolling128_min": 85.20522703936368,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 138,
+        "required": 138
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "resident-strips",
+    "source_sha256": "8c42b7dc507a89924dd836f7cf17906f8b470f5bbbda374a59fef1f00a18d40d",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 91.44714842376257,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3030,
+          "tok_s": 90.50454895575207,
+          "rolling128_min": 74.5052479140383,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3147,
+          "tok_s": 91.44714842376257,
+          "rolling128_min": 81.45625491095232,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2870,
+          "tok_s": 92.57299508296576,
+          "rolling128_min": 83.42461656157009,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "resident-strips",
+      "status": "not_promoted",
+      "median_tok_s": 93.26621995523318,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2820,
+          "tok_s": 93.36359620289778,
+          "rolling128_min": 87.39861330626495,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3154,
+          "tok_s": 92.82378836951018,
+          "rolling128_min": 85.38074712092833,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2772,
+          "tok_s": 93.26621995523318,
+          "rolling128_min": 82.89070453330649,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 128,
+        "required": 128
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "resident-swizzle",
+    "source_sha256": "6a4efb2fd3bdd84ec0e2e4c773d3ffee44a20c32dcbe01f6941a68290b892ef5",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.47293781495883,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2642,
+          "tok_s": 91.7669781925759,
+          "rolling128_min": 88.15135336141374,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3103,
+          "tok_s": 92.47293781495883,
+          "rolling128_min": 88.98943895204467,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2977,
+          "tok_s": 92.80409070684424,
+          "rolling128_min": 88.96813370345124,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "resident-swizzle",
+      "status": "not_promoted",
+      "median_tok_s": 92.28699568027793,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3027,
+          "tok_s": 91.61839167019998,
+          "rolling128_min": 74.02170128680301,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3643,
+          "tok_s": 92.28699568027793,
+          "rolling128_min": 82.57135173474664,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3280,
+          "tok_s": 93.11871267463617,
+          "rolling128_min": 85.71657290355529,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 126,
+        "required": 126
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "window-aq-count",
+    "source_sha256": "4e7ea96ab68c5d2f9f594531c5257f369dbc86098b815a0b9c6ac6aae59d1ae6",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.58874425102995,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2821,
+          "tok_s": 87.71652577792518,
+          "rolling128_min": 79.19262947045603,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2878,
+          "tok_s": 90.83784695820695,
+          "rolling128_min": 84.36422092984353,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3892,
+          "tok_s": 90.58874425102995,
+          "rolling128_min": 86.60924730372824,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "window-aq-count",
+      "status": "not_promoted",
+      "median_tok_s": 89.8488293039285,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2759,
+          "tok_s": 89.93192582537337,
+          "rolling128_min": 84.26296605921372,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3112,
+          "tok_s": 89.8488293039285,
+          "rolling128_min": 84.6853016629568,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3387,
+          "tok_s": 89.71042371474803,
+          "rolling128_min": 81.6085787001076,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 118,
+        "required": 118
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "window-aq-four",
+    "source_sha256": "b69c301c3c46fdfaaaad511a1f50db41186caac4f345858c18dbce7324b6bf99",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 88.2382948419172,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2652,
+          "tok_s": 91.15669191244336,
+          "rolling128_min": 87.29937462455594,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3041,
+          "tok_s": 88.1538799379136,
+          "rolling128_min": 81.23134525606278,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3403,
+          "tok_s": 88.2382948419172,
+          "rolling128_min": 80.8888200586428,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "window-aq-four",
+      "status": "frozen",
+      "median_tok_s": 89.31860795191109,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2825,
+          "tok_s": 89.10176853150247,
+          "rolling128_min": 81.63442480462706,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3462,
+          "tok_s": 89.38502443937392,
+          "rolling128_min": 81.05021923403908,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2965,
+          "tok_s": 89.31860795191109,
+          "rolling128_min": 82.13614119171662,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 118,
+        "required": 118
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "window-read-pair",
+    "source_sha256": "b1a487649c927517037af0e1585577fd9390e7f55085c51862386f6d43375925",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.31089865513992,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3048,
+          "tok_s": 90.05088587819507,
+          "rolling128_min": 76.43092882497676,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2994,
+          "tok_s": 92.71660414247354,
+          "rolling128_min": 83.88934979331279,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2744,
+          "tok_s": 92.31089865513992,
+          "rolling128_min": 90.48866927894316,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "window-read-pair",
+      "status": "not_promoted",
+      "median_tok_s": 89.37831090143374,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3219,
+          "tok_s": 89.37831090143374,
+          "rolling128_min": 82.71779246693961,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3597,
+          "tok_s": 89.39198537817343,
+          "rolling128_min": 84.67437253353664,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3068,
+          "tok_s": 89.0142835045743,
+          "rolling128_min": 84.6073988933268,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 124,
+        "required": 124
+      }
+    }
+  },
+  {
+    "round": 30,
+    "session": "window-resident-hc",
+    "source_sha256": "2d2296bada3c7d6489ce0dae04daa943ba9f66f721971f9dafd0b4788dc785ce",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.20704196702908,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2671,
+          "tok_s": 89.96727969587035,
+          "rolling128_min": 78.32291563619349,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3459,
+          "tok_s": 90.20704196702908,
+          "rolling128_min": 82.90408134768319,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3050,
+          "tok_s": 90.48058069003089,
+          "rolling128_min": 83.54170982767221,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "window-resident-hc",
+      "status": "frozen",
+      "median_tok_s": 93.31333732346484,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2875,
+          "tok_s": 93.61471226332378,
+          "rolling128_min": 91.82841906024132,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2916,
+          "tok_s": 93.31333732346484,
+          "rolling128_min": 87.62271988239044,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3278,
+          "tok_s": 92.57037976075469,
+          "rolling128_min": 86.50135179172706,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 125,
+        "required": 125
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-cross-halfk",
+    "source_sha256": "20970fa805033b75de151341d2ee79d1824b95e0b2bec97028c0d352f3229b7e",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 91.51624238635463,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3534,
+          "tok_s": 91.51624238635463,
+          "rolling128_min": 85.85858072558673,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3066,
+          "tok_s": 91.22681388129146,
+          "rolling128_min": 86.257429811506,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2800,
+          "tok_s": 91.62254916175333,
+          "rolling128_min": 89.30860470594601,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-cross-halfk",
+      "status": "not_promoted",
+      "median_tok_s": 92.04041039890608,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2449,
+          "tok_s": 92.7104882345605,
+          "rolling128_min": 88.82422062227747,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3255,
+          "tok_s": 92.04041039890608,
+          "rolling128_min": 88.53278835594345,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3428,
+          "tok_s": 91.6973403341215,
+          "rolling128_min": 89.29467337609053,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 140,
+        "required": 140
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-down-wave",
+    "source_sha256": "538677f33678045817898df629dd846aa18e693008254c417f4e03c062a5a869",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 91.23582999019318,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2865,
+          "tok_s": 91.23582999019318,
+          "rolling128_min": 80.03697809352894,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3052,
+          "tok_s": 93.41269789060905,
+          "rolling128_min": 85.19398694713723,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3491,
+          "tok_s": 90.27575605609738,
+          "rolling128_min": 83.2790569126587,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-down-wave",
+      "status": "not_promoted",
+      "median_tok_s": 90.84276203944988,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2637,
+          "tok_s": 91.07317134806351,
+          "rolling128_min": 89.04776250392281,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3632,
+          "tok_s": 90.84276203944988,
+          "rolling128_min": 83.25928894062264,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2985,
+          "tok_s": 90.48476003037952,
+          "rolling128_min": 82.88993115643724,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 126,
+        "required": 126
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-hc-halfk",
+    "source_sha256": "caf4c5a867ca07767cc1621187a8a679c2c9fcd8d77ef8194e9d74f3cb60b8d7",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 91.19220362034049,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2780,
+          "tok_s": 91.25231962385338,
+          "rolling128_min": 89.22859167508426,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3296,
+          "tok_s": 91.19220362034049,
+          "rolling128_min": 82.40786228005894,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2909,
+          "tok_s": 91.17067614118636,
+          "rolling128_min": 82.97764931161791,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-hc-halfk",
+      "status": "not_promoted",
+      "median_tok_s": 92.35150966914118,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2672,
+          "tok_s": 90.60913675614208,
+          "rolling128_min": 72.8899424196313,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2969,
+          "tok_s": 92.35150966914118,
+          "rolling128_min": 84.76855931660879,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2951,
+          "tok_s": 92.95636924464486,
+          "rolling128_min": 84.64770732786985,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 126,
+        "required": 126
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-key-after",
+    "source_sha256": "5996c83357d57f984a5c761924744b946e34fb9d7b52d7d4fc4d0e4637c91b16",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 95.17812460636117,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2934,
+          "tok_s": 95.07444723632456,
+          "rolling128_min": 87.02003593317907,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3414,
+          "tok_s": 95.2531353960661,
+          "rolling128_min": 86.88919175217532,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2727,
+          "tok_s": 95.17812460636117,
+          "rolling128_min": 83.13787885391028,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-key-after",
+      "status": "not_promoted",
+      "median_tok_s": 93.03742910245711,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2895,
+          "tok_s": 92.39982670569435,
+          "rolling128_min": 84.24966279891676,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3438,
+          "tok_s": 93.03742910245711,
+          "rolling128_min": 84.6842693642865,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3518,
+          "tok_s": 93.4799892469196,
+          "rolling128_min": 89.00601239331068,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 128,
+        "required": 128
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-packet-octets",
+    "source_sha256": "b4e57cc015aca4ab34f45481c78a280758444abdb5098b7009c348add1049d43",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.26142046688338,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2900,
+          "tok_s": 92.26142046688338,
+          "rolling128_min": 81.57536651318892,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3369,
+          "tok_s": 91.86476789278439,
+          "rolling128_min": 85.73543406830152,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2948,
+          "tok_s": 92.47696903065822,
+          "rolling128_min": 85.35260669250962,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-packet-octets",
+      "status": "not_promoted",
+      "median_tok_s": 92.82318193438796,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2791,
+          "tok_s": 93.62072359115747,
+          "rolling128_min": 88.85127029685847,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3297,
+          "tok_s": 92.82318193438796,
+          "rolling128_min": 88.83209778688854,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3439,
+          "tok_s": 92.7730701267831,
+          "rolling128_min": 86.49351469926562,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 131,
+        "required": 131
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-ple-gate",
+    "source_sha256": "4ebc9e59c11996d5f6c8e154d350c3ab04d7baff6b5c9d67eb6f5e5fa3f774f1",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.68427917951063,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2966,
+          "tok_s": 90.65257084407058,
+          "rolling128_min": 87.3562218817142,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2797,
+          "tok_s": 90.68427917951063,
+          "rolling128_min": 85.98111971949511,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3832,
+          "tok_s": 91.07562579975323,
+          "rolling128_min": 86.4365340466784,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-ple-gate",
+      "status": "not_promoted",
+      "median_tok_s": 91.63761523472013,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3041,
+          "tok_s": 91.29646746337933,
+          "rolling128_min": 86.521683074277,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2966,
+          "tok_s": 91.63761523472013,
+          "rolling128_min": 88.72811948660944,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3310,
+          "tok_s": 91.95632195728753,
+          "rolling128_min": 86.44692855098226,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 128,
+        "required": 128
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-ple-packet",
+    "source_sha256": "83b71a5df58614a6957435ba3ad2bd45de4718ed1f5bfa0e6196363fff09ff30",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 93.1874498383107,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3177,
+          "tok_s": 93.0957083353196,
+          "rolling128_min": 89.31988492509333,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3257,
+          "tok_s": 93.2995027432522,
+          "rolling128_min": 89.1954775498449,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3528,
+          "tok_s": 93.1874498383107,
+          "rolling128_min": 88.05722125580283,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-ple-packet",
+      "status": "not_promoted",
+      "median_tok_s": 92.90594360937342,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2532,
+          "tok_s": 94.57308130518093,
+          "rolling128_min": 88.81123203654619,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2821,
+          "tok_s": 92.90594360937342,
+          "rolling128_min": 88.29873101444029,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2865,
+          "tok_s": 91.90865611334121,
+          "rolling128_min": 87.766005966864,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 130,
+        "required": 130
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-rank-wave",
+    "source_sha256": "aac02a3ef3995a0b7a13c615fa9292122ea5ccbb29e8e65cbb7ec0dc9bf82598",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 91.35712944203424,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3189,
+          "tok_s": 91.28504952795491,
+          "rolling128_min": 78.13645725561788,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3543,
+          "tok_s": 91.86174274929814,
+          "rolling128_min": 82.70020977642977,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3299,
+          "tok_s": 91.35712944203424,
+          "rolling128_min": 82.99331033890888,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-rank-wave",
+      "status": "not_promoted",
+      "median_tok_s": 90.96714504152014,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2876,
+          "tok_s": 91.73441076844716,
+          "rolling128_min": 79.5887522616667,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2971,
+          "tok_s": 90.96714504152014,
+          "rolling128_min": 86.9117148023755,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3668,
+          "tok_s": 90.90194588176061,
+          "rolling128_min": 86.61233068789575,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 128,
+        "required": 128
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-residual-chain",
+    "source_sha256": "68bbac034101e0d348e10be18a47783a16c44518084876a397ea44c909d45394",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.72352769344222,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2626,
+          "tok_s": 90.52394677832532,
+          "rolling128_min": 88.33706181230957,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3886,
+          "tok_s": 90.79011095401336,
+          "rolling128_min": 86.27786654023473,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2809,
+          "tok_s": 90.72352769344222,
+          "rolling128_min": 85.9448530835805,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-residual-chain",
+      "status": "not_promoted",
+      "median_tok_s": 91.23816182607374,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2629,
+          "tok_s": 91.23816182607374,
+          "rolling128_min": 87.99576053583947,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3392,
+          "tok_s": 90.99139152650753,
+          "rolling128_min": 82.1542990877202,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3129,
+          "tok_s": 91.32562986693375,
+          "rolling128_min": 82.06298004724619,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 128,
+        "required": 128
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-shared-panel",
+    "source_sha256": "bc97991301e8d10144573be97ff47871e41b84a9f4a241903ddf8258792d5455",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.04354889560852,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2387,
+          "tok_s": 91.2502892931952,
+          "rolling128_min": 89.4010280391925,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3364,
+          "tok_s": 92.04354889560852,
+          "rolling128_min": 84.22113880974416,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3094,
+          "tok_s": 92.41714743205654,
+          "rolling128_min": 84.23858466427292,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-shared-panel",
+      "status": "frozen",
+      "median_tok_s": 95.25535237886218,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2704,
+          "tok_s": 95.19458161594561,
+          "rolling128_min": 84.54996865801421,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3321,
+          "tok_s": 95.25535237886218,
+          "rolling128_min": 86.3649552659494,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3255,
+          "tok_s": 95.7131529630547,
+          "rolling128_min": 89.93242764138388,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 131,
+        "required": 131
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-state-octets",
+    "source_sha256": "e5318aac3ac04400f3b1154dda0926e834d7c9fd553fd95a034f636193e1ed90",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 89.85563807716647,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3358,
+          "tok_s": 89.44428570043458,
+          "rolling128_min": 83.27836916449658,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3144,
+          "tok_s": 89.85563807716647,
+          "rolling128_min": 84.81750854948189,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3325,
+          "tok_s": 90.04114014659547,
+          "rolling128_min": 86.53300232167118,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-state-octets",
+      "status": "not_promoted",
+      "median_tok_s": 90.07994598517769,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2940,
+          "tok_s": 89.88806137584214,
+          "rolling128_min": 86.11816823897762,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2919,
+          "tok_s": 90.07994598517769,
+          "rolling128_min": 86.14915830525874,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3472,
+          "tok_s": 90.41882950562322,
+          "rolling128_min": 86.73206165960862,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 126,
+        "required": 126
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "r31-word-price",
+    "source_sha256": "574ac77ad2dbb06dfc7f40d0a227cb16680a2345098ddf32f7aa8ec0e52cef27",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 92.07486178584942,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3479,
+          "tok_s": 90.56044368718598,
+          "rolling128_min": 82.12087630552764,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3304,
+          "tok_s": 92.07486178584942,
+          "rolling128_min": 86.20201570895806,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2995,
+          "tok_s": 92.55179357824095,
+          "rolling128_min": 86.01556802883644,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r31-word-price",
+      "status": "frozen",
+      "median_tok_s": 93.47916872114817,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2720,
+          "tok_s": 93.47916872114817,
+          "rolling128_min": 86.00834740037885,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3602,
+          "tok_s": 92.86668234392857,
+          "rolling128_min": 84.53775262595269,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2885,
+          "tok_s": 93.53261535229366,
+          "rolling128_min": 86.98114315002525,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 127,
+        "required": 127
+      }
+    }
+  },
+  {
+    "round": 31,
+    "session": "resident-cross",
+    "source_sha256": "d1221cf4852fff85da1c9443d9551f1004c5bab8de45143f860859ee64d89c18",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 90.97680368053278,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2670,
+          "tok_s": 90.64371939051789,
+          "rolling128_min": 82.39560650667556,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3404,
+          "tok_s": 90.97680368053278,
+          "rolling128_min": 82.95376959499329,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3041,
+          "tok_s": 91.06318111015332,
+          "rolling128_min": 82.32530769550283,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "resident-cross",
+      "status": "not_promoted",
+      "median_tok_s": 92.37963607126065,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3108,
+          "tok_s": 92.37963607126065,
+          "rolling128_min": 81.61559129718157,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3518,
+          "tok_s": 92.21763501514877,
+          "rolling128_min": 83.29840846008355,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2802,
+          "tok_s": 92.83149696411029,
+          "rolling128_min": 90.61045597087639,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 139,
+        "required": 139
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-duo-octets",
+    "source_sha256": "962f399abbe76bf3d50ad95c62e98a0d88c271bb2bfd38e70d77d18df9ddb0fd",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 96.75431327916678,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.75431327916678,
+          "rolling128_min": 88.1149516558446,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.62700585927487,
+          "rolling128_min": 88.48061657179284,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.45049159020247,
+          "rolling128_min": 89.55921207663982,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-duo-octets",
+      "status": "not_promoted",
+      "median_tok_s": 96.3409043407457,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.73427899930293,
+          "rolling128_min": 88.89377437076139,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.3409043407457,
+          "rolling128_min": 87.20959173952694,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.09111032348173,
+          "rolling128_min": 90.04480529716223,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 135,
+        "required": 135
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-embed-views",
+    "source_sha256": "007a8c5b07260de5b9f55e33616b90e5ff28af75162d6f49e07db5a8d47f5383",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 94.34519649018212,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.26935161345135,
+          "rolling128_min": 83.17777359537469,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 94.34519649018212,
+          "rolling128_min": 84.57451033597098,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 94.38503411655142,
+          "rolling128_min": 85.22109882754066,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-embed-views",
+      "status": "not_promoted",
+      "median_tok_s": 95.11922097146488,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.07882773424711,
+          "rolling128_min": 86.6008654773166,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.11922097146488,
+          "rolling128_min": 85.99537874706732,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.31654406659975,
+          "rolling128_min": 86.99001096447374,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 140,
+        "required": 140
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-field-duo",
+    "source_sha256": "454ebf9fad678913275305b73cc8ecad50882723b00115eb50b598db03df8cfb",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 93.63833751024289,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2795,
+          "tok_s": 92.041334583432,
+          "rolling128_min": 83.84594593568396,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3509,
+          "tok_s": 93.63833751024289,
+          "rolling128_min": 89.70468169207655,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2626,
+          "tok_s": 94.12241565471533,
+          "rolling128_min": 88.9474345100026,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-field-duo",
+      "status": "not_promoted",
+      "median_tok_s": 95.08086174975966,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2960,
+          "tok_s": 95.08086174975966,
+          "rolling128_min": 88.00971375705005,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3890,
+          "tok_s": 95.11397336268803,
+          "rolling128_min": 89.83523287669759,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3338,
+          "tok_s": 93.61960492176982,
+          "rolling128_min": 86.83884004130083,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 132,
+        "required": 132
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-joint-weave",
+    "source_sha256": "028c1175e435902ddbcc9afc254274aa5ae4dffbfe1cc8a8c8c2a044b61bfec6",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 96.44958746763909,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.37386880051476,
+          "rolling128_min": 93.74936668414526,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.44958746763909,
+          "rolling128_min": 91.09601125928384,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.53755694786278,
+          "rolling128_min": 92.51148188517432,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-joint-weave",
+      "status": "not_promoted",
+      "median_tok_s": 95.73372346566352,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 92.259141347851,
+          "rolling128_min": 79.76425830863353,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.73372346566352,
+          "rolling128_min": 85.43297148594769,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.03612705748385,
+          "rolling128_min": 85.32112600613262,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 135,
+        "required": 135
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-last-main",
+    "source_sha256": "309d32b661625f5a06b42d39ec0cc4f74de8c86db330fdd87f590eea111fcd29",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 95.88316483396017,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.85681452949439,
+          "rolling128_min": 82.12593816038775,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.88316483396017,
+          "rolling128_min": 88.12662568541725,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.17206496859335,
+          "rolling128_min": 88.43958071851814,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-last-main",
+      "status": "frozen",
+      "median_tok_s": 96.37473934276576,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.37473934276576,
+          "rolling128_min": 86.03533076241985,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.3210208977487,
+          "rolling128_min": 88.86481736881466,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.09105767453173,
+          "rolling128_min": 87.79297728438317,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 135,
+        "required": 135
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-ordered-cut",
+    "source_sha256": "8c518579dc7a89e2caa1e67dfe547394ef189b8410e5ba07dc427112ab696c90",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 93.63012805525875,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2609,
+          "tok_s": 94.25192169377493,
+          "rolling128_min": 92.2530855632561,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3938,
+          "tok_s": 93.50205475502712,
+          "rolling128_min": 85.1101027277408,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2958,
+          "tok_s": 93.63012805525875,
+          "rolling128_min": 88.40475826480679,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-ordered-cut",
+      "status": "not_promoted",
+      "median_tok_s": 94.20810187539895,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.63310296812412,
+          "rolling128_min": 85.69982669589743,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 94.16641334801366,
+          "rolling128_min": 87.20404551156692,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 94.20810187539895,
+          "rolling128_min": 85.99897203182023,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 132,
+        "required": 132
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-ordered-four",
+    "source_sha256": "27fb4b1fb4abcf52580e17cc0e3e8966a03b33daefca854d462315bfd55654e0",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 93.92331157096255,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2827,
+          "tok_s": 93.02220021517735,
+          "rolling128_min": 88.4785306469751,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3189,
+          "tok_s": 93.92331157096255,
+          "rolling128_min": 91.6632041550289,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3123,
+          "tok_s": 94.32820063791782,
+          "rolling128_min": 90.12496827437427,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-ordered-four",
+      "status": "not_promoted",
+      "median_tok_s": 95.15924238915426,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.92763385442503,
+          "rolling128_min": 84.73903199660285,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.15924238915426,
+          "rolling128_min": 84.98402142198155,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 95.8877862173276,
+          "rolling128_min": 86.11365817448497,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 132,
+        "required": 132
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-ordered-octets",
+    "source_sha256": "95fa100bac855e5ef71302bd1b4923bfa20b880546c90ebc279a4b16881c6616",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 94.67896178641722,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3355,
+          "tok_s": 94.98419915100676,
+          "rolling128_min": 90.89892305047552,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 4051,
+          "tok_s": 94.25095582772524,
+          "rolling128_min": 87.62572326027754,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2992,
+          "tok_s": 94.67896178641722,
+          "rolling128_min": 91.67975513068899,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-ordered-octets",
+      "status": "frozen",
+      "median_tok_s": 96.2880092499693,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.2880092499693,
+          "rolling128_min": 84.75698026156321,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.44249562521436,
+          "rolling128_min": 87.17241310394034,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 95.45988529661726,
+          "rolling128_min": 87.74146353521371,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 134,
+        "required": 134
+      }
+    }
+  },
+  {
+    "round": 32,
+    "session": "r32-quartet",
+    "source_sha256": "6a5374980c120bbf87d7e305d29580460739a8efdb6ceb5431fc3bbc222d6ebe",
+    "same_session_control": {
+      "build": "unlabelled",
+      "status": "control",
+      "median_tok_s": 93.37171335421863,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2829,
+          "tok_s": 95.1178020502097,
+          "rolling128_min": 85.8603792888473,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3043,
+          "tok_s": 93.37171335421863,
+          "rolling128_min": 88.48095980287377,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3308,
+          "tok_s": 93.22001079397886,
+          "rolling128_min": 89.0869091873363,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-quartet",
+      "status": "not_promoted",
+      "median_tok_s": 94.86159909782401,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2888,
+          "tok_s": 94.10655020887421,
+          "rolling128_min": 88.86539912542084,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 2746,
+          "tok_s": 94.86159909782401,
+          "rolling128_min": 91.01680912795332,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3083,
+          "tok_s": 94.92675141239977,
+          "rolling128_min": 90.23472744128148,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 131,
+        "required": 131
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r32-last-leaf",
+    "source_sha256": "81f9326b06daf3d1f69e9bbde97e336246247240bcc81c7b23c9e2cb52d903ec",
+    "same_session_control": {
+      "build": "r32-last-main",
+      "status": "control",
+      "median_tok_s": 96.43444427762671,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.02688126467963,
+          "rolling128_min": 89.53155614726427,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.43444427762671,
+          "rolling128_min": 90.7539732647928,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.46488418192594,
+          "rolling128_min": 87.74448341491605,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r32-last-leaf",
+      "status": "not_promoted",
+      "median_tok_s": 96.32122697595354,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.6804085749942,
+          "rolling128_min": 83.69409398086707,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 96.32122697595354,
+          "rolling128_min": 87.3916125476489,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.93997189866552,
+          "rolling128_min": 88.38283681140852,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 136,
+        "required": 136
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-gap-map",
+    "source_sha256": "b2b201f5a71812a8fb0706bf5f56094c90ccef7c1cb348a30f850835a1e88d5f",
+    "same_session_control": {
+      "build": "r32-last-main",
+      "status": "control",
+      "median_tok_s": 95.93807218794025,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 95.27676331193601,
+          "rolling128_min": 87.25110050898262,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 6.0891742839012295,
+          "last_s": 40.71461584302597
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.93807218794025,
+          "rolling128_min": 90.1250840230132,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.640237944899127,
+          "last_s": 39.46414044778794
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 95.95114809802972,
+          "rolling128_min": 88.78263394830299,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.643538599135354,
+          "last_s": 37.50350130512379
+        }
+      ],
+      "stream_sha256": "4fdaffb9941db0dc9cd8ab45698b198bf023e102db736d16f648b75e5364d968"
+    },
+    "candidate": {
+      "build": "r33-gap-map",
+      "status": "frozen",
+      "median_tok_s": 99.50256123333389,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 98.90874967389648,
+          "rolling128_min": 88.3484870962579,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.846560463076457,
+          "last_s": 39.200535828014836
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.50256123333389,
+          "rolling128_min": 90.92084911983005,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.622485783882439,
+          "last_s": 38.234711637953296
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 99.60752324008108,
+          "rolling128_min": 90.57573375361343,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.623599234968424,
+          "last_s": 36.31405213009566
+        }
+      ],
+      "checkpoint": {
+        "hits": 144,
+        "required": 144
+      },
+      "stream_sha256": "2b066afdc5380ffd5fda92f8a7395f2bf24795a8926011c6e95977297954dcf5"
+    },
+    "short128": [
+      {
+        "arm": "before",
+        "tok_s": [
+          90.54792595801311,
+          94.0612430802986
+        ],
+        "median": 92.30458451915585
+      },
+      {
+        "arm": "trial",
+        "tok_s": [
+          97.97414177551116,
+          98.2649813358941
+        ],
+        "median": 98.11956155570263
+      },
+      {
+        "arm": "after",
+        "tok_s": [
+          94.60015401243989,
+          97.62975129248933
+        ],
+        "median": 96.11495265246461
+      }
+    ],
+    "run_archive_sha256": "e4e11f79e9c59c5c7387dbd20f9a08b222f375bfe8281f02c2e1684df353c809",
+    "hardware": {
+      "cards": 10,
+      "coverage": true
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-home-table",
+    "source_sha256": "cdac87a718f9d7e1cd0f436c6d83b375d300cefffab371ceee1bba8cdf2f9c57",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 99.04551484627467,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 100.31062577251858,
+          "rolling128_min": 91.15564095433625,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.04551484627467,
+          "rolling128_min": 88.72102629668125,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.3006049283471,
+          "rolling128_min": 89.00073162514789,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-home-table",
+      "status": "not_promoted",
+      "median_tok_s": 97.20954347947473,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.20954347947473,
+          "rolling128_min": 87.00471073615068,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.19617035060612,
+          "rolling128_min": 87.57717562727832,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.23832824630328,
+          "rolling128_min": 88.74283975699271,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 143,
+        "required": 143
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-epoch",
+    "source_sha256": "610a8142740c310b551cde3ca7ead06f40701c35dc621f151d9a2e018b892914",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 97.11614708522649,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.92580319281151,
+          "rolling128_min": 91.49459961931498,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.11614708522649,
+          "rolling128_min": 92.310968820053,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.63309792837482,
+          "rolling128_min": 92.78175365362713,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-epoch",
+      "status": "not_promoted",
+      "median_tok_s": 97.58969211422507,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.21329752470386,
+          "rolling128_min": 92.68604040554983,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.58969211422507,
+          "rolling128_min": 90.63791769623846,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.21939261564185,
+          "rolling128_min": 93.53962854557128,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-expand",
+    "source_sha256": "3be374b6549e4f665b534696139b6b394b4affc801228b0c89b55beb2b067746",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 95.58953102915468,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.58253264151944,
+          "rolling128_min": 88.02015457604487,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.58953102915468,
+          "rolling128_min": 90.13897595894224,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.3104488101141,
+          "rolling128_min": 93.23464772540216,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-expand",
+      "status": "not_promoted",
+      "median_tok_s": 97.01562153651268,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.01562153651268,
+          "rolling128_min": 89.25724590460914,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.06975257339924,
+          "rolling128_min": 87.04392568921561,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.74661724347204,
+          "rolling128_min": 87.04935430918489,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 146,
+        "required": 146
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-index",
+    "source_sha256": "9dd63f536fc3957fefd8f13b22b6c5a9e8a27198083b005314a01aa46d4e5a8e",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 98.9454435685397,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 98.9454435685397,
+          "rolling128_min": 88.83627891076596,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.55989843305144,
+          "rolling128_min": 90.04999838732897,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.74096901072284,
+          "rolling128_min": 88.87796517811961,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-index",
+      "status": "not_promoted",
+      "median_tok_s": 95.9270730696717,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 98.13723942682242,
+          "rolling128_min": 89.0741920123545,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 95.9270730696717,
+          "rolling128_min": 85.41436522571489,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 95.62145658706143,
+          "rolling128_min": 85.7824466136113,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-line",
+    "source_sha256": "1c0e9aa548ea5dfc5f1ed5c022aa9552c0ae546791e62ed507bda97339280fbb",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 97.71164556512448,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.7064510558024,
+          "rolling128_min": 92.84326655822868,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 98.01717806135171,
+          "rolling128_min": 93.44783740637826,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.71164556512448,
+          "rolling128_min": 89.41502542456058,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-line",
+      "status": "not_promoted",
+      "median_tok_s": 97.25154446151755,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.64288373240691,
+          "rolling128_min": 89.79332039374734,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.25154446151755,
+          "rolling128_min": 87.08903827642551,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 95.54810098208425,
+          "rolling128_min": 86.87489038655839,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-retire",
+    "source_sha256": "3c36f2406be9541589975202f6d204278f966b7f665d29aa88945b746bc11b6c",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 98.08109795701033,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 98.08109795701033,
+          "rolling128_min": 87.59553937830468,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.37571948939382,
+          "rolling128_min": 89.1666665020248,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.18595280064969,
+          "rolling128_min": 91.62591514281135,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-retire",
+      "status": "not_promoted",
+      "median_tok_s": 98.0889636646796,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.85863367726908,
+          "rolling128_min": 92.01861354335882,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 98.15287920489621,
+          "rolling128_min": 89.58739612532376,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.0889636646796,
+          "rolling128_min": 89.37434713868147,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-rowcast",
+    "source_sha256": "7b554b51df6344dfa28d9d5d2d1cb9fbedbf2d5168d0992ad509da0bce957262",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 100.2486937962264,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 100.2486937962264,
+          "rolling128_min": 95.77523788474036,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.936681502964348,
+          "last_s": 38.8448409519624
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 100.4255943073496,
+          "rolling128_min": 91.97594538518186,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.682050148025155,
+          "last_s": 37.9945300729014
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 100.22616311660087,
+          "rolling128_min": 95.37407648947378,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.633926210924983,
+          "last_s": 36.13494415814057
+        }
+      ],
+      "stream_sha256": "f5fdfd5ac8b254899a71f984f584fe6b0b079aa4658424e962189a538a2f3d90"
+    },
+    "candidate": {
+      "build": "r33-map-rowcast",
+      "status": "not_promoted",
+      "median_tok_s": 99.94201264035169,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 100.3351954566576,
+          "rolling128_min": 96.38731376919667,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.979677384952083,
+          "last_s": 38.85946582793258
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.94201264035169,
+          "rolling128_min": 95.54048463583703,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.6279580988921225,
+          "last_s": 38.09678591485135
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.45649544419459,
+          "rolling128_min": 93.57088417877988,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false,
+          "first_s": 5.541327083017677,
+          "last_s": 36.909169586142525
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      },
+      "stream_sha256": "bb8e407f4b5c0f45025f0eaffd4a902a0d4b0e2385867e70de2c8554615ff3a4"
+    },
+    "short128": [
+      {
+        "arm": "before",
+        "tok_s": [
+          97.13276349433471,
+          97.23804996158019
+        ],
+        "median": 97.18540672795746
+      },
+      {
+        "arm": "trial",
+        "tok_s": [
+          98.08776822226143,
+          99.00448805636982
+        ],
+        "median": 98.54612813931563
+      },
+      {
+        "arm": "after",
+        "tok_s": [
+          94.2916990960335,
+          94.72274441196734
+        ],
+        "median": 94.50722175400043
+      }
+    ],
+    "run_archive_sha256": "6e4c63df417f00ad31b13c9358b4f3a1ccdc7f078e1a1832ca47d4920af1ad8f",
+    "hold": {
+      "application_clocks_mhz": [
+        715,
+        1189
+      ],
+      "clock_samples": 720,
+      "cards": 10,
+      "role": "same_session_control",
+      "promotion": false,
+      "environment_matches_frozen": true,
+      "entry_matches_frozen": true,
+      "manifest_matches_frozen": true,
+      "source_sha256": "c750c99f2d46a4b3e981227f85e9b94485172b6ac8cb525f3b0e967994564cbe"
+    },
+    "hardware": {
+      "cards": 10,
+      "coverage": true
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-rows2",
+    "source_sha256": "07f7488755eabd065fcce67df332e3939795359a972c81ececf7f5805d7b294e",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 97.45034376551959,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.2418403913657,
+          "rolling128_min": 87.62775314772615,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.45034376551959,
+          "rolling128_min": 87.94972012759476,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 97.46264137653125,
+          "rolling128_min": 87.97055358775789,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-rows2",
+      "status": "not_promoted",
+      "median_tok_s": 98.37873987057341,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.55954240149579,
+          "rolling128_min": 87.98904728570278,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 98.37873987057341,
+          "rolling128_min": 88.14168382055772,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.77785087705453,
+          "rolling128_min": 90.49302715444536,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 150,
+        "required": 150
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-stripe",
+    "source_sha256": "dc8c79ef951b45c08c13c0584e9525e21fc4085f855d17e3217be4c72a8f489e",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 99.57497161375065,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 99.33220226838371,
+          "rolling128_min": 88.61424853443916,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.57497161375065,
+          "rolling128_min": 91.97850996964071,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 99.69867426586212,
+          "rolling128_min": 91.85431673359491,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-stripe",
+      "status": "not_promoted",
+      "median_tok_s": 99.12124779453018,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 99.12124779453018,
+          "rolling128_min": 91.77027817443259,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 99.6319226715721,
+          "rolling128_min": 95.72010054365776,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.12705877974915,
+          "rolling128_min": 93.73199947899964,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-map-tile",
+    "source_sha256": "2051ebc38b53c25823810ac28bbd50a31dd5520ba3f6aceb57fa9d9d4a1ec8bb",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 97.54762835825032,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.32683059622532,
+          "rolling128_min": 88.65956379062342,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.54762835825032,
+          "rolling128_min": 88.16593274118334,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.00808426287912,
+          "rolling128_min": 92.37479927395071,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-map-tile",
+      "status": "not_promoted",
+      "median_tok_s": 98.46505438982236,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 98.24408209679703,
+          "rolling128_min": 93.42401868116562,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 98.46505438982236,
+          "rolling128_min": 95.17543839550751,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.9690042290271,
+          "rolling128_min": 92.52372966970755,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 145,
+        "required": 145
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-resident-input",
+    "source_sha256": "bb6a11d557112e79543e918f42bbf09f745aaed8bccd8d317892b456b26a97ee",
+    "same_session_control": {
+      "build": "r32-last-main",
+      "status": "control",
+      "median_tok_s": 96.87915377460416,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 96.23797922264136,
+          "rolling128_min": 81.04938065704317,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.23857878138304,
+          "rolling128_min": 86.9482940140034,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 96.87915377460416,
+          "rolling128_min": 86.57475829696568,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-resident-input",
+      "status": "not_promoted",
+      "median_tok_s": 94.62982673720106,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 94.62982673720106,
+          "rolling128_min": 85.29221608705718,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 94.40929445828887,
+          "rolling128_min": 86.3239706496284,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 94.9536711504348,
+          "rolling128_min": 86.53124415965377,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 143,
+        "required": 143
+      }
+    }
+  },
+  {
+    "round": 33,
+    "session": "r33-tile-reply",
+    "source_sha256": "51296c3496d5b4d5eadebfa187deb6137fb542176ecabaf4cb69b102be03dafa",
+    "same_session_control": {
+      "build": "r33-gap-map",
+      "status": "control",
+      "median_tok_s": 97.87815318591886,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.87815318591886,
+          "rolling128_min": 93.00335653019056,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 97.87760963900078,
+          "rolling128_min": 91.47096640913372,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.24674291710754,
+          "rolling128_min": 93.83042633318503,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ]
+    },
+    "candidate": {
+      "build": "r33-tile-reply",
+      "status": "not_promoted",
+      "median_tok_s": 98.45361970192957,
+      "results": [
+        {
+          "task": "handover",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3300,
+          "tok_s": 97.4687054592082,
+          "rolling128_min": 86.9637681028282,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "capacity",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3246,
+          "tok_s": 98.45361970192957,
+          "rolling128_min": 88.2618906145165,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        },
+        {
+          "task": "drill",
+          "prompt": 262144,
+          "cached_tokens": 261756,
+          "recomputed_tokens": 388,
+          "tokens": 3058,
+          "tok_s": 98.53663899500674,
+          "rolling128_min": 90.25887853666403,
+          "retrieval_passed": true,
+          "completion_marker": true,
+          "stop_type": "eos",
+          "truncated": false
+        }
+      ],
+      "checkpoint": {
+        "hits": 143,
+        "required": 143
+      }
+    }
+  }
+]
